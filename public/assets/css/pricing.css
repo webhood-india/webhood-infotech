@@ -1,0 +1,465 @@
+/* Pricing Page Styles */
+
+/* Hero */
+.pricing-hero {
+    padding: 80px 0 80px;
+    background: white;
+    text-align: center;
+}
+
+.pricing-hero h1 {
+    font-size: 4rem;
+    letter-spacing: -0.02em;
+    color: #0b1120;
+    margin-bottom: 20px;
+}
+
+.pricing-hero p {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+}
+
+/* Tagline Banner */
+.pricing-tagline {
+    background: var(--bg-light);
+    padding: 60px 0;
+    text-align: center;
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.pricing-tagline p {
+    font-size: 1.5rem;
+    color: var(--text-muted);
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.pricing-tagline p strong {
+    color: #0b1120;
+}
+
+/* Engagement Models */
+.engagement-section {
+    padding: 60px 0;
+    background: white;
+    text-align: center;
+}
+
+.engagement-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+    color: #0b1120;
+}
+
+.engagement-section > p {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    margin-bottom: 60px;
+}
+
+.engagement-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    align-items: start;
+}
+
+.engagement-card {
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 40px 32px;
+    text-align: left;
+    position: relative;
+    transition: var(--transition);
+}
+
+.engagement-card:hover {
+    box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+    transform: translateY(-4px);
+}
+
+.engagement-card.popular {
+    border-color: var(--primary);
+    box-shadow: 0 10px 30px rgba(59, 130, 246, 0.12);
+}
+
+.popular-badge {
+    position: absolute;
+    top: -13px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--primary);
+    color: white;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 4px 14px;
+    border-radius: 100px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+}
+
+.engagement-icon {
+    width: 52px;
+    height: 52px;
+    background: rgba(59, 130, 246, 0.08);
+    color: var(--primary);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.engagement-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    color: #0b1120;
+}
+
+.engagement-card > p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+    line-height: 1.6;
+}
+
+.engagement-features {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.engagement-feature {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.check-icon {
+    color: var(--primary);
+    flex-shrink: 0;
+}
+
+/* Investment Range */
+.investment-section {
+    padding: 60px 0;
+    background: var(--bg-light);
+    text-align: center;
+}
+
+.investment-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+    color: #0b1120;
+}
+
+.investment-section > p {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    margin-bottom: 60px;
+}
+
+.pricing-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.pricing-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 32px 40px;
+    border-bottom: 1px solid var(--border-color);
+    transition: var(--transition);
+}
+
+.pricing-row:last-child {
+    border-bottom: none;
+}
+
+.pricing-row:hover {
+    background: var(--bg-light);
+}
+
+.pricing-row-left h4 {
+    font-size: 1.1rem;
+    color: #0b1120;
+    margin-bottom: 6px;
+}
+
+.pricing-row-left p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.pricing-row-right {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #0b1120;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.pricing-row-right .price-plus {
+    color: var(--primary);
+}
+
+/* What Impacts Cost */
+.impacts-section {
+    padding: 60px 0;
+    background: var(--bg-light);
+    text-align: center;
+}
+
+.impacts-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+    color: #0b1120;
+}
+
+.impacts-section > p {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    margin-bottom: 60px;
+}
+
+.impacts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.impact-item {
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 32px;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    text-align: left;
+    transition: var(--transition);
+}
+
+.impact-item:hover {
+    box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+    transform: translateY(-3px);
+}
+
+.impact-icon {
+    width: 48px;
+    height: 48px;
+    background: rgba(59, 130, 246, 0.08);
+    color: var(--primary);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.impact-text h4 {
+    font-size: 1.05rem;
+    margin-bottom: 8px;
+    color: #0b1120;
+}
+
+.impact-text p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+/* What You Get */
+.value-section {
+    padding: 60px 0;
+    background: white;
+    text-align: center;
+}
+
+.value-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+    color: #0b1120;
+}
+
+.value-section > p {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    margin-bottom: 60px;
+}
+
+.value-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.value-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.value-icon {
+    width: 56px;
+    height: 56px;
+    background: rgba(59, 130, 246, 0.08);
+    color: var(--primary);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.value-item h4 {
+    font-size: 1rem;
+    color: #0b1120;
+    margin: 0;
+}
+
+.value-item p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+}
+
+/* Webhood Difference */
+.difference-box {
+    background: var(--bg-light);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    padding: 50px 60px;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.difference-icon {
+    width: 56px;
+    height: 56px;
+    background: rgba(59, 130, 246, 0.1);
+    color: var(--primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 24px;
+}
+
+.difference-box h2 {
+    font-size: 1.75rem;
+    margin-bottom: 16px;
+    color: #0b1120;
+}
+
+.difference-box p {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.difference-box p a {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+/* Final CTA */
+.pricing-final-cta {
+    background: #0f172a;
+    padding: 60px 0;
+    text-align: center;
+    color: white;
+}
+
+.pricing-final-cta h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.pricing-final-cta p {
+    font-size: 1.1rem;
+    color: #94a3b8;
+    max-width: 600px;
+    margin: 0 auto 40px;
+    line-height: 1.6;
+}
+
+.pricing-final-cta .cta-btns {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+}
+
+.btn-cta-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 32px;
+    background: var(--primary);
+    color: white;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1.05rem;
+    transition: var(--transition);
+}
+
+.btn-cta-primary:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+.btn-cta-outline {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 32px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: white;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1.05rem;
+    transition: var(--transition);
+}
+
+.btn-cta-outline:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .value-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .pricing-hero h1 { font-size: 2.8rem; }
+    .engagement-grid { grid-template-columns: 1fr; }
+    .impacts-grid { grid-template-columns: 1fr; }
+    .value-grid { grid-template-columns: repeat(2, 1fr); }
+    .pricing-row { flex-direction: column; align-items: flex-start; gap: 12px; }
+    .pricing-row-right { text-align: left; }
+    .difference-box { padding: 40px 24px; }
+    .pricing-final-cta .cta-btns { flex-direction: column; align-items: center; }
+}

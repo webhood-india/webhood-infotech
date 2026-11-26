@@ -1,0 +1,469 @@
+/* Infrastructure Page Styles */
+
+body {
+    overflow-x: hidden;
+    width: 100%;
+    margin: 0;
+}
+
+h1, h2, h3, h4 { word-wrap: break-word; overflow-wrap: break-word; }
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Hero */
+.infra-hero {
+    padding: 80px 0 80px;
+    background: white;
+    text-align: center;
+}
+
+.infra-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 16px;
+    background: rgba(59, 130, 246, 0.08);
+    border: 1px solid rgba(59, 130, 246, 0.2);
+    border-radius: 100px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--primary);
+    margin-bottom: 28px;
+}
+
+.infra-hero h1 {
+    font-size: 4rem;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: #0b1120;
+    margin-bottom: 20px;
+}
+
+.infra-hero p {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Tagline Banner */
+.tagline-banner {
+    background: var(--bg-light);
+    padding: 60px 0;
+    text-align: center;
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.tagline-banner p {
+    font-size: 1.5rem;
+    color: var(--text-muted);
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.tagline-banner p strong {
+    color: #0b1120;
+}
+
+/* Core Services */
+.core-services {
+    padding: 60px 0;
+    background: white;
+    text-align: center;
+}
+
+.core-services h2 {
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+    color: #0b1120;
+}
+
+.core-services > p {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    margin-bottom: 60px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.service-card {
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 36px 30px;
+    text-align: left;
+    transition: var(--transition);
+}
+
+.service-card:hover {
+    box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+    transform: translateY(-4px);
+    border-color: rgba(59, 130, 246, 0.3);
+}
+
+.service-icon {
+    width: 48px;
+    height: 48px;
+    background: rgba(59, 130, 246, 0.08);
+    color: var(--primary);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.service-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+    color: #0b1120;
+}
+
+.service-card p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+/* Why Infrastructure Matters */
+.why-infra {
+    padding: 60px 0;
+    background: var(--bg-light);
+}
+
+.why-infra-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.why-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #0b1120;
+}
+
+.why-content > p {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.why-points {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.why-point {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+}
+
+.why-point-icon {
+    width: 40px;
+    height: 40px;
+    background: rgba(59, 130, 246, 0.1);
+    color: var(--primary);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.why-point-text h4 {
+    font-size: 1.05rem;
+    margin-bottom: 6px;
+    color: #0b1120;
+}
+
+.why-point-text p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+.why-visual {
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    padding: 50px 40px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.03);
+}
+
+.visual-stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.visual-stat {
+    text-align: center;
+    padding: 24px;
+    background: var(--bg-light);
+    border-radius: 12px;
+}
+
+.visual-stat .stat-number {
+    font-family: 'Outfit', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 8px;
+}
+
+.visual-stat .stat-label {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+/* How It Connects */
+.how-connects {
+    padding: 60px 0;
+    background: white;
+    text-align: center;
+}
+
+.how-connects h2 {
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+    color: #0b1120;
+}
+
+.how-connects > p {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    margin-bottom: 60px;
+}
+
+.connect-flow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.connect-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.connect-icon {
+    width: 72px;
+    height: 72px;
+    background: rgba(59, 130, 246, 0.08);
+    color: var(--primary);
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.connect-label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #0b1120;
+}
+
+.connect-arrow {
+    color: #94a3b8;
+    margin: 0 8px;
+    margin-bottom: 24px;
+    flex-shrink: 0;
+}
+
+.connect-note {
+    font-size: 1rem;
+    color: var(--text-muted);
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Seamless Integration */
+.integration-section {
+    padding: 60px 0;
+    background: var(--bg-light);
+}
+
+.integration-box {
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    padding: 60px 40px;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.02);
+}
+
+.integration-icon {
+    width: 64px;
+    height: 64px;
+    background: rgba(59, 130, 246, 0.08);
+    color: var(--primary);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 24px;
+}
+
+.integration-box h2 {
+    font-size: 2rem;
+    margin-bottom: 16px;
+    color: #0b1120;
+}
+
+.integration-box p {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    max-width: 650px;
+    margin: 0 auto 32px;
+    line-height: 1.6;
+}
+
+.integration-box p strong {
+    color: #0b1120;
+}
+
+.integration-tags {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.integration-tag {
+    padding: 8px 20px;
+    border: 1px solid rgba(59, 130, 246, 0.3);
+    color: var(--primary);
+    border-radius: 100px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    background: rgba(59, 130, 246, 0.04);
+}
+
+/* Final CTA */
+.infra-final-cta {
+    background: #0f172a;
+    padding: 60px 0;
+    text-align: center;
+    color: white;
+}
+
+.infra-final-cta h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.infra-final-cta p {
+    font-size: 1.1rem;
+    color: #94a3b8;
+    max-width: 600px;
+    margin: 0 auto 40px;
+    line-height: 1.6;
+}
+
+.infra-final-cta .cta-btns {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+}
+
+.btn-cta-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 32px;
+    background: var(--primary);
+    color: white;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1.05rem;
+    transition: var(--transition);
+}
+
+.btn-cta-primary:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+.btn-cta-outline {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 32px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1.05rem;
+    transition: var(--transition);
+}
+
+.btn-cta-outline:hover {
+    background: rgba(255,255,255,0.1);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .why-infra-grid {
+        grid-template-columns: 1fr;
+    }
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .connect-flow {
+        gap: 12px;
+    }
+}
+
+@media (max-width: 768px) {
+    .infra-hero h1 {
+        font-size: 2.2rem !important;
+    }
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+    .visual-stat-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .infra-final-cta .cta-btns {
+        flex-direction: column;
+        align-items: center;
+    }
+    .connect-flow {
+        flex-direction: column;
+        align-items: center;
+    }
+    .connect-arrow {
+        transform: rotate(90deg);
+        margin: 0;
+    }
+    .infra-final-cta h2 { font-size: 2.2rem; }
+    .tagline-banner p { font-size: 1.2rem; }
+    section { overflow: hidden; }
+}

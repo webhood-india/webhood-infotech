@@ -1,0 +1,5686 @@
+{
+  "privacy-policy": [
+    {
+      "type": "h1",
+      "text": "Privacy Policy"
+    },
+    {
+      "type": "p",
+      "text": "Last Updated: June 15, 2026"
+    },
+    {
+      "type": "p",
+      "text": "These Terms & Conditions govern the use of our website, products, software, SaaS platforms, AI\n            solutions, automation services, consulting services, mobile applications, and all other services\n            offered by Webhood Infotech. Please read them carefully before engaging our services."
+    },
+    {
+      "type": "h2",
+      "text": "1. Introduction"
+    },
+    {
+      "type": "p",
+      "text": "Webhood Infotech (\"Webhood\", \"Company\", \"we\", \"our\", or \"us\")\n    respects your privacy and is committed to protecting your personal information."
+    },
+    {
+      "type": "p",
+      "text": "This Privacy Policy explains how we collect, use, store, process,\n    disclose, and protect information when you:"
+    },
+    {
+      "type": "li",
+      "text": "Visit our website"
+    },
+    {
+      "type": "li",
+      "text": "Submit inquiry forms"
+    },
+    {
+      "type": "li",
+      "text": "Contact us by email, phone, WhatsApp, or social media"
+    },
+    {
+      "type": "li",
+      "text": "Purchase products or services"
+    },
+    {
+      "type": "li",
+      "text": "Use our software applications"
+    },
+    {
+      "type": "li",
+      "text": "Use our SaaS platforms"
+    },
+    {
+      "type": "li",
+      "text": "Use AI-powered services"
+    },
+    {
+      "type": "li",
+      "text": "Subscribe to newsletters or marketing communications"
+    },
+    {
+      "type": "li",
+      "text": "Interact with any products, services, applications, platforms, or solutions operated by Webhood Infotech"
+    },
+    {
+      "type": "p",
+      "text": "By using our services, you consent to the practices described in this\n    Privacy Policy."
+    },
+    {
+      "type": "h2",
+      "text": "2. Business Information"
+    },
+    {
+      "type": "h2",
+      "text": "3. Information We Collect"
+    },
+    {
+      "type": "p",
+      "text": "We may collect information directly from you, automatically through\n    technology, or from third-party services."
+    },
+    {
+      "type": "li",
+      "text": "Full name"
+    },
+    {
+      "type": "li",
+      "text": "Business name"
+    },
+    {
+      "type": "li",
+      "text": "Company details"
+    },
+    {
+      "type": "li",
+      "text": "Email address"
+    },
+    {
+      "type": "li",
+      "text": "Phone number"
+    },
+    {
+      "type": "li",
+      "text": "Billing address"
+    },
+    {
+      "type": "li",
+      "text": "Shipping address"
+    },
+    {
+      "type": "li",
+      "text": "Tax information"
+    },
+    {
+      "type": "li",
+      "text": "Payment information"
+    },
+    {
+      "type": "li",
+      "text": "Communication preferences"
+    },
+    {
+      "type": "li",
+      "text": "Project requirements"
+    },
+    {
+      "type": "li",
+      "text": "Branding assets"
+    },
+    {
+      "type": "li",
+      "text": "Logos"
+    },
+    {
+      "type": "li",
+      "text": "Documents"
+    },
+    {
+      "type": "li",
+      "text": "Marketing materials"
+    },
+    {
+      "type": "li",
+      "text": "Technical specifications"
+    },
+    {
+      "type": "li",
+      "text": "Business workflows"
+    },
+    {
+      "type": "li",
+      "text": "Customer data supplied by the Client"
+    },
+    {
+      "type": "li",
+      "text": "IP address"
+    },
+    {
+      "type": "li",
+      "text": "Browser type"
+    },
+    {
+      "type": "li",
+      "text": "Device information"
+    },
+    {
+      "type": "li",
+      "text": "Operating system"
+    },
+    {
+      "type": "li",
+      "text": "Screen resolution"
+    },
+    {
+      "type": "li",
+      "text": "Geographic location (approximate)"
+    },
+    {
+      "type": "li",
+      "text": "Language settings"
+    },
+    {
+      "type": "li",
+      "text": "Website usage statistics"
+    },
+    {
+      "type": "li",
+      "text": "Referral sources"
+    },
+    {
+      "type": "li",
+      "text": "Pages viewed"
+    },
+    {
+      "type": "li",
+      "text": "Session duration"
+    },
+    {
+      "type": "li",
+      "text": "Navigation paths"
+    },
+    {
+      "type": "li",
+      "text": "Click activity"
+    },
+    {
+      "type": "li",
+      "text": "Download activity"
+    },
+    {
+      "type": "li",
+      "text": "User interactions"
+    },
+    {
+      "type": "li",
+      "text": "Feature usage"
+    },
+    {
+      "type": "h2",
+      "text": "4. How We Collect Information"
+    },
+    {
+      "type": "p",
+      "text": "Information may be collected through:"
+    },
+    {
+      "type": "li",
+      "text": "Website forms"
+    },
+    {
+      "type": "li",
+      "text": "Contact forms"
+    },
+    {
+      "type": "li",
+      "text": "Email communications"
+    },
+    {
+      "type": "li",
+      "text": "WhatsApp communications"
+    },
+    {
+      "type": "li",
+      "text": "Phone calls"
+    },
+    {
+      "type": "li",
+      "text": "Support tickets"
+    },
+    {
+      "type": "li",
+      "text": "Client onboarding forms"
+    },
+    {
+      "type": "li",
+      "text": "SaaS account registrations"
+    },
+    {
+      "type": "li",
+      "text": "API integrations"
+    },
+    {
+      "type": "li",
+      "text": "Cookies"
+    },
+    {
+      "type": "li",
+      "text": "Analytics tools"
+    },
+    {
+      "type": "li",
+      "text": "Marketing platforms"
+    },
+    {
+      "type": "h2",
+      "text": "5. How We Use Information"
+    },
+    {
+      "type": "p",
+      "text": "We may use information to:"
+    },
+    {
+      "type": "li",
+      "text": "Provide services"
+    },
+    {
+      "type": "li",
+      "text": "Deliver projects"
+    },
+    {
+      "type": "li",
+      "text": "Manage accounts"
+    },
+    {
+      "type": "li",
+      "text": "Process payments"
+    },
+    {
+      "type": "li",
+      "text": "Respond to inquiries"
+    },
+    {
+      "type": "li",
+      "text": "Improve services"
+    },
+    {
+      "type": "li",
+      "text": "Personalize user experiences"
+    },
+    {
+      "type": "li",
+      "text": "Deliver software updates"
+    },
+    {
+      "type": "li",
+      "text": "Monitor security"
+    },
+    {
+      "type": "li",
+      "text": "Provide customer support"
+    },
+    {
+      "type": "li",
+      "text": "Analyze website performance"
+    },
+    {
+      "type": "li",
+      "text": "Send service notifications"
+    },
+    {
+      "type": "li",
+      "text": "Send marketing communications"
+    },
+    {
+      "type": "li",
+      "text": "Comply with legal obligations"
+    },
+    {
+      "type": "h2",
+      "text": "6. Legal Basis for Processing"
+    },
+    {
+      "type": "p",
+      "text": "Where applicable, we process information based on:"
+    },
+    {
+      "type": "li",
+      "text": "User consent"
+    },
+    {
+      "type": "li",
+      "text": "Contractual necessity"
+    },
+    {
+      "type": "li",
+      "text": "Legitimate business interests"
+    },
+    {
+      "type": "li",
+      "text": "Compliance with legal obligations"
+    },
+    {
+      "type": "li",
+      "text": "Protection of legal rights"
+    },
+    {
+      "type": "h2",
+      "text": "7. Cookies and Tracking Technologies"
+    },
+    {
+      "type": "p",
+      "text": "Our website and applications may use:"
+    },
+    {
+      "type": "li",
+      "text": "Essential cookies"
+    },
+    {
+      "type": "li",
+      "text": "Performance cookies"
+    },
+    {
+      "type": "li",
+      "text": "Analytics cookies"
+    },
+    {
+      "type": "li",
+      "text": "Functional cookies"
+    },
+    {
+      "type": "li",
+      "text": "Marketing cookies"
+    },
+    {
+      "type": "li",
+      "text": "Session cookies"
+    },
+    {
+      "type": "p",
+      "text": "Cookies help us:"
+    },
+    {
+      "type": "li",
+      "text": "Improve website functionality"
+    },
+    {
+      "type": "li",
+      "text": "Analyze user behavior"
+    },
+    {
+      "type": "li",
+      "text": "Enhance security"
+    },
+    {
+      "type": "li",
+      "text": "Personalize experiences"
+    },
+    {
+      "type": "li",
+      "text": "Measure marketing effectiveness"
+    },
+    {
+      "type": "p",
+      "text": "Users may disable cookies through browser settings, although certain\n    features may become unavailable."
+    },
+    {
+      "type": "h2",
+      "text": "8. Analytics and Marketing Tools"
+    },
+    {
+      "type": "p",
+      "text": "We may use services including but not limited to:"
+    },
+    {
+      "type": "li",
+      "text": "Google Analytics"
+    },
+    {
+      "type": "li",
+      "text": "Google Tag Manager"
+    },
+    {
+      "type": "li",
+      "text": "Google Search Console"
+    },
+    {
+      "type": "li",
+      "text": "Meta Pixel"
+    },
+    {
+      "type": "li",
+      "text": "LinkedIn Insights"
+    },
+    {
+      "type": "li",
+      "text": "Microsoft Clarity"
+    },
+    {
+      "type": "li",
+      "text": "Email marketing platforms"
+    },
+    {
+      "type": "li",
+      "text": "CRM systems"
+    },
+    {
+      "type": "li",
+      "text": "Advertising platforms"
+    },
+    {
+      "type": "p",
+      "text": "These providers may collect information according to their own\n    privacy policies."
+    },
+    {
+      "type": "h2",
+      "text": "9. Communication Data"
+    },
+    {
+      "type": "p",
+      "text": "When contacting Webhood through:"
+    },
+    {
+      "type": "li",
+      "text": "Email"
+    },
+    {
+      "type": "li",
+      "text": "WhatsApp"
+    },
+    {
+      "type": "li",
+      "text": "Phone"
+    },
+    {
+      "type": "li",
+      "text": "Live Chat"
+    },
+    {
+      "type": "li",
+      "text": "Support Tickets"
+    },
+    {
+      "type": "li",
+      "text": "Social Media"
+    },
+    {
+      "type": "li",
+      "text": "Support purposes"
+    },
+    {
+      "type": "li",
+      "text": "Quality assurance"
+    },
+    {
+      "type": "li",
+      "text": "Training"
+    },
+    {
+      "type": "li",
+      "text": "Security"
+    },
+    {
+      "type": "li",
+      "text": "Legal compliance"
+    },
+    {
+      "type": "h2",
+      "text": "10. Payment Information"
+    },
+    {
+      "type": "p",
+      "text": "Payments may be processed through third-party payment providers."
+    },
+    {
+      "type": "h2",
+      "text": "11. Client Project Data"
+    },
+    {
+      "type": "p",
+      "text": "During project execution, Clients may provide information necessary\n    for the successful delivery of services."
+    },
+    {
+      "type": "li",
+      "text": "Documents"
+    },
+    {
+      "type": "li",
+      "text": "Databases"
+    },
+    {
+      "type": "li",
+      "text": "Customer information"
+    },
+    {
+      "type": "li",
+      "text": "Business records"
+    },
+    {
+      "type": "li",
+      "text": "Internal workflows"
+    },
+    {
+      "type": "li",
+      "text": "Marketing assets"
+    },
+    {
+      "type": "li",
+      "text": "Software credentials"
+    },
+    {
+      "type": "p",
+      "text": "Such information shall be used solely for project-related purposes\n    unless otherwise authorized."
+    },
+    {
+      "type": "p",
+      "text": "Clients remain responsible for ensuring they possess legal authority\n    to provide such information."
+    },
+    {
+      "type": "h2",
+      "text": "12. AI Services and Data Processing"
+    },
+    {
+      "type": "p",
+      "text": "Certain services may utilize artificial intelligence technologies."
+    },
+    {
+      "type": "p",
+      "text": "Where AI-powered tools are used:"
+    },
+    {
+      "type": "li",
+      "text": "User inputs may be processed through AI systems."
+    },
+    {
+      "type": "li",
+      "text": "Outputs may be generated automatically."
+    },
+    {
+      "type": "li",
+      "text": "AI-generated responses may contain inaccuracies."
+    },
+    {
+      "type": "li",
+      "text": "Human review may be required."
+    },
+    {
+      "type": "p",
+      "text": "Webhood may use AI technologies to improve operational efficiency,\n    customer support, automation workflows, and software functionality."
+    },
+    {
+      "type": "p",
+      "text": "Sensitive information should not be submitted to AI systems unless\n    explicitly required and authorized."
+    },
+    {
+      "type": "h2",
+      "text": "13. SaaS Platforms and User Accounts"
+    },
+    {
+      "type": "p",
+      "text": "Users of Webhood software platforms may provide:"
+    },
+    {
+      "type": "li",
+      "text": "Account information"
+    },
+    {
+      "type": "li",
+      "text": "Usage data"
+    },
+    {
+      "type": "li",
+      "text": "Uploaded content"
+    },
+    {
+      "type": "li",
+      "text": "Business information"
+    },
+    {
+      "type": "li",
+      "text": "Communication records"
+    },
+    {
+      "type": "p",
+      "text": "We may use such information to:"
+    },
+    {
+      "type": "li",
+      "text": "Operate the platform"
+    },
+    {
+      "type": "li",
+      "text": "Maintain security"
+    },
+    {
+      "type": "li",
+      "text": "Improve services"
+    },
+    {
+      "type": "li",
+      "text": "Prevent abuse"
+    },
+    {
+      "type": "li",
+      "text": "Comply with legal obligations"
+    },
+    {
+      "type": "h2",
+      "text": "14. Data Sharing"
+    },
+    {
+      "type": "p",
+      "text": "We do not sell personal information."
+    },
+    {
+      "type": "p",
+      "text": "However, information may be shared with:"
+    },
+    {
+      "type": "li",
+      "text": "Employees"
+    },
+    {
+      "type": "li",
+      "text": "Contractors"
+    },
+    {
+      "type": "li",
+      "text": "Freelancers"
+    },
+    {
+      "type": "li",
+      "text": "Hosting providers"
+    },
+    {
+      "type": "li",
+      "text": "Cloud providers"
+    },
+    {
+      "type": "li",
+      "text": "Payment processors"
+    },
+    {
+      "type": "li",
+      "text": "Domain registrars"
+    },
+    {
+      "type": "li",
+      "text": "Legal advisors"
+    },
+    {
+      "type": "li",
+      "text": "Government authorities where legally required"
+    },
+    {
+      "type": "p",
+      "text": "Information shall be shared only when reasonably necessary to\n    provide services, comply with legal obligations, or protect\n    legitimate business interests."
+    },
+    {
+      "type": "h2",
+      "text": "15. International Data Transfers"
+    },
+    {
+      "type": "p",
+      "text": "Webhood may serve clients worldwide."
+    },
+    {
+      "type": "p",
+      "text": "Information may be processed, stored, or transferred across\n    different countries where:"
+    },
+    {
+      "type": "li",
+      "text": "Service providers operate"
+    },
+    {
+      "type": "li",
+      "text": "Infrastructure is located"
+    },
+    {
+      "type": "li",
+      "text": "Business operations require"
+    },
+    {
+      "type": "p",
+      "text": "By using our services, users acknowledge and consent to such\n    international transfers where applicable."
+    },
+    {
+      "type": "h2",
+      "text": "16. Data Retention"
+    },
+    {
+      "type": "p",
+      "text": "We retain information for as long as reasonably necessary to:"
+    },
+    {
+      "type": "li",
+      "text": "Deliver services"
+    },
+    {
+      "type": "li",
+      "text": "Maintain business records"
+    },
+    {
+      "type": "li",
+      "text": "Comply with legal requirements"
+    },
+    {
+      "type": "li",
+      "text": "Resolve disputes"
+    },
+    {
+      "type": "li",
+      "text": "Enforce agreements"
+    },
+    {
+      "type": "p",
+      "text": "Retention periods may vary depending upon the type of information\n    involved, applicable legal obligations, and operational needs."
+    },
+    {
+      "type": "h2",
+      "text": "17. Security Measures"
+    },
+    {
+      "type": "p",
+      "text": "Webhood employs commercially reasonable security measures designed\n    to protect information against unauthorized access, misuse, or disclosure."
+    },
+    {
+      "type": "li",
+      "text": "Access controls"
+    },
+    {
+      "type": "li",
+      "text": "Authentication systems"
+    },
+    {
+      "type": "li",
+      "text": "Security monitoring"
+    },
+    {
+      "type": "li",
+      "text": "Secure hosting practices"
+    },
+    {
+      "type": "li",
+      "text": "Encryption where applicable"
+    },
+    {
+      "type": "li",
+      "text": "Backup procedures"
+    },
+    {
+      "type": "p",
+      "text": "However, no system can guarantee absolute security."
+    },
+    {
+      "type": "p",
+      "text": "Users acknowledge that transmission of information over the internet\n    carries inherent risks."
+    },
+    {
+      "type": "h2",
+      "text": "18. Data Breaches"
+    },
+    {
+      "type": "p",
+      "text": "In the event of a security incident or data breach, Webhood may:"
+    },
+    {
+      "type": "li",
+      "text": "Investigate the incident"
+    },
+    {
+      "type": "li",
+      "text": "Mitigate risks"
+    },
+    {
+      "type": "li",
+      "text": "Notify affected parties where legally required"
+    },
+    {
+      "type": "li",
+      "text": "Cooperate with relevant authorities"
+    },
+    {
+      "type": "p",
+      "text": "The timing and scope of notifications shall be determined in accordance\n    with applicable laws and operational considerations."
+    },
+    {
+      "type": "h2",
+      "text": "19. User Rights"
+    },
+    {
+      "type": "p",
+      "text": "Subject to applicable laws, users may have rights relating to the\n    processing of their personal information."
+    },
+    {
+      "type": "li",
+      "text": "Access personal information"
+    },
+    {
+      "type": "li",
+      "text": "Correct inaccurate information"
+    },
+    {
+      "type": "li",
+      "text": "Request deletion"
+    },
+    {
+      "type": "li",
+      "text": "Restrict processing"
+    },
+    {
+      "type": "li",
+      "text": "Withdraw consent"
+    },
+    {
+      "type": "li",
+      "text": "Object to certain processing activities"
+    },
+    {
+      "type": "p",
+      "text": "Reasonable verification may be required before processing requests."
+    },
+    {
+      "type": "h2",
+      "text": "20. Children's Privacy"
+    },
+    {
+      "type": "p",
+      "text": "Webhood services are not directed toward children under the age of 18."
+    },
+    {
+      "type": "p",
+      "text": "We do not knowingly collect personal information from minors."
+    },
+    {
+      "type": "p",
+      "text": "If such information is discovered, reasonable efforts will be made\n    to remove it in accordance with applicable legal requirements."
+    },
+    {
+      "type": "h2",
+      "text": "21. Third-Party Websites"
+    },
+    {
+      "type": "p",
+      "text": "Our website, applications, or communications may contain links to\n    third-party websites."
+    },
+    {
+      "type": "p",
+      "text": "Webhood is not responsible for:"
+    },
+    {
+      "type": "li",
+      "text": "Third-party content"
+    },
+    {
+      "type": "li",
+      "text": "Privacy practices"
+    },
+    {
+      "type": "li",
+      "text": "Security measures"
+    },
+    {
+      "type": "li",
+      "text": "Policies of external websites"
+    },
+    {
+      "type": "p",
+      "text": "Users should review the privacy policies of any third-party services\n    they access."
+    },
+    {
+      "type": "h2",
+      "text": "22. Compliance with Laws"
+    },
+    {
+      "type": "p",
+      "text": "Webhood may disclose information when reasonably necessary to:"
+    },
+    {
+      "type": "li",
+      "text": "Comply with legal obligations"
+    },
+    {
+      "type": "li",
+      "text": "Enforce agreements"
+    },
+    {
+      "type": "li",
+      "text": "Protect rights"
+    },
+    {
+      "type": "li",
+      "text": "Investigate fraud"
+    },
+    {
+      "type": "li",
+      "text": "Prevent abuse"
+    },
+    {
+      "type": "li",
+      "text": "Protect public safety"
+    },
+    {
+      "type": "h2",
+      "text": "23. Business Transfers"
+    },
+    {
+      "type": "p",
+      "text": "In the event of a business transaction involving Webhood, user\n    information may form part of the transferred assets."
+    },
+    {
+      "type": "li",
+      "text": "Merger"
+    },
+    {
+      "type": "li",
+      "text": "Acquisition"
+    },
+    {
+      "type": "li",
+      "text": "Investment transaction"
+    },
+    {
+      "type": "li",
+      "text": "Corporate restructuring"
+    },
+    {
+      "type": "li",
+      "text": "Sale of assets"
+    },
+    {
+      "type": "p",
+      "text": "Any such transfer shall remain subject to applicable legal\n    requirements and confidentiality obligations."
+    },
+    {
+      "type": "h2",
+      "text": "24. Changes to this Privacy Policy"
+    },
+    {
+      "type": "p",
+      "text": "Webhood reserves the right to modify this Privacy Policy at any time."
+    },
+    {
+      "type": "h2",
+      "text": "25. Contact Us"
+    },
+    {
+      "type": "p",
+      "text": "For privacy-related questions, requests, or concerns, please contact:"
+    },
+    {
+      "type": "p",
+      "text": "By using our website, products, services, software, SaaS platforms,\n    and applications, you acknowledge that you have read, understood,\n    and agreed to this Privacy Policy."
+    }
+  ],
+  "terms-and-conditions": [
+    {
+      "type": "h1",
+      "text": "Terms & Conditions"
+    },
+    {
+      "type": "p",
+      "text": "Last Updated: June 15, 2026"
+    },
+    {
+      "type": "p",
+      "text": "These Terms & Conditions govern the use of our website, products, software, SaaS platforms, AI\n            solutions, automation services, consulting services, mobile applications, and all other services\n            offered by Webhood Infotech. Please read them carefully before engaging our services."
+    },
+    {
+      "type": "h2",
+      "text": "1. Introduction"
+    },
+    {
+      "type": "p",
+      "text": "Welcome to Webhood Infotech (\"Webhood\", \"Company\", \"we\", \"our\", or \"us\")."
+    },
+    {
+      "type": "p",
+      "text": "These Terms & Conditions govern the use of our website, products, software, SaaS platforms, AI\n              solutions, automation services, consulting services, mobile applications, website development\n              services, software development services, support services, maintenance services, and any other\n              services offered by Webhood Infotech."
+    },
+    {
+      "type": "p",
+      "text": "By accessing our website, engaging our services, purchasing our products, signing a proposal,\n              approving a quotation, paying an invoice, subscribing to a service, or otherwise interacting with\n              Webhood Infotech, you agree to be bound by these Terms & Conditions."
+    },
+    {
+      "type": "p",
+      "text": "If you do not agree with these Terms, you must not use our services."
+    },
+    {
+      "type": "h2",
+      "text": "2. Business Information"
+    },
+    {
+      "type": "h2",
+      "text": "3. Services Covered"
+    },
+    {
+      "type": "p",
+      "text": "These Terms apply to, but are not limited to:"
+    },
+    {
+      "type": "li",
+      "text": "Website Design & Development"
+    },
+    {
+      "type": "li",
+      "text": "E-Commerce Solutions"
+    },
+    {
+      "type": "li",
+      "text": "Custom Software Development"
+    },
+    {
+      "type": "li",
+      "text": "Mobile Application Development"
+    },
+    {
+      "type": "li",
+      "text": "SaaS Products"
+    },
+    {
+      "type": "li",
+      "text": "AI Solutions"
+    },
+    {
+      "type": "li",
+      "text": "AI Chatbots"
+    },
+    {
+      "type": "li",
+      "text": "AI Sales Assistants"
+    },
+    {
+      "type": "li",
+      "text": "CRM Solutions"
+    },
+    {
+      "type": "li",
+      "text": "ERP Solutions"
+    },
+    {
+      "type": "li",
+      "text": "Automation Services"
+    },
+    {
+      "type": "li",
+      "text": "Marketing Technology Solutions"
+    },
+    {
+      "type": "li",
+      "text": "Hosting Management"
+    },
+    {
+      "type": "li",
+      "text": "Domain Management"
+    },
+    {
+      "type": "li",
+      "text": "Maintenance Services"
+    },
+    {
+      "type": "li",
+      "text": "Technical Consulting"
+    },
+    {
+      "type": "li",
+      "text": "Digital Transformation Services"
+    },
+    {
+      "type": "li",
+      "text": "Subscription Services"
+    },
+    {
+      "type": "li",
+      "text": "Future Products and Services introduced by Webhood"
+    },
+    {
+      "type": "h2",
+      "text": "4. Client Responsibilities"
+    },
+    {
+      "type": "p",
+      "text": "Clients agree to:"
+    },
+    {
+      "type": "li",
+      "text": "Provide accurate information."
+    },
+    {
+      "type": "li",
+      "text": "Provide content, logos, branding materials, and credentials when requested."
+    },
+    {
+      "type": "li",
+      "text": "Review deliverables within reasonable time."
+    },
+    {
+      "type": "li",
+      "text": "Provide approvals and feedback promptly."
+    },
+    {
+      "type": "li",
+      "text": "Maintain legal rights to all submitted content."
+    },
+    {
+      "type": "li",
+      "text": "Ensure their business activities comply with applicable laws."
+    },
+    {
+      "type": "p",
+      "text": "The Client shall remain solely responsible for all content supplied to Webhood."
+    },
+    {
+      "type": "h2",
+      "text": "5. Quotations and Proposals"
+    },
+    {
+      "type": "p",
+      "text": "All quotations, estimates, and proposals issued by Webhood are valid for thirty (30) days unless\n              otherwise stated."
+    },
+    {
+      "type": "p",
+      "text": "Pricing, timelines, scope, milestones, and deliverables are defined in the applicable proposal,\n              quotation, contract, invoice, or service agreement."
+    },
+    {
+      "type": "p",
+      "text": "In case of conflict between these Terms and a signed agreement, the signed agreement shall prevail."
+    },
+    {
+      "type": "h2",
+      "text": "6. Payment Terms"
+    },
+    {
+      "type": "p",
+      "text": "Payment schedules may vary based on:"
+    },
+    {
+      "type": "li",
+      "text": "Project scope"
+    },
+    {
+      "type": "li",
+      "text": "Project complexity"
+    },
+    {
+      "type": "li",
+      "text": "Budget"
+    },
+    {
+      "type": "li",
+      "text": "Engagement model"
+    },
+    {
+      "type": "li",
+      "text": "Service category"
+    },
+    {
+      "type": "p",
+      "text": "Specific payment milestones shall be defined in the proposal, quotation, invoice, or service\n              agreement."
+    },
+    {
+      "type": "p",
+      "text": "Work may not commence until required advance payment is received."
+    },
+    {
+      "type": "p",
+      "text": "Webhood reserves the right to suspend or delay work where payments remain outstanding."
+    },
+    {
+      "type": "p",
+      "text": "Ownership of deliverables shall not transfer until full payment has been received."
+    },
+    {
+      "type": "h2",
+      "text": "7. Late Payments"
+    },
+    {
+      "type": "p",
+      "text": "If any payment remains overdue:"
+    },
+    {
+      "type": "li",
+      "text": "Webhood may suspend work immediately."
+    },
+    {
+      "type": "li",
+      "text": "Webhood may withhold project files."
+    },
+    {
+      "type": "li",
+      "text": "Webhood may suspend support services."
+    },
+    {
+      "type": "li",
+      "text": "Webhood may suspend account access."
+    },
+    {
+      "type": "li",
+      "text": "Delivery timelines may be revised accordingly."
+    },
+    {
+      "type": "p",
+      "text": "All costs associated with payment recovery shall be the responsibility of the Client."
+    },
+    {
+      "type": "h2",
+      "text": "8. Project Delays"
+    },
+    {
+      "type": "p",
+      "text": "Clients must provide required materials, approvals, credentials, and feedback in a timely manner."
+    },
+    {
+      "type": "p",
+      "text": "Where a Client causes delays, Webhood shall not be responsible for resulting timeline extensions."
+    },
+    {
+      "type": "p",
+      "text": "If the Client remains unresponsive:"
+    },
+    {
+      "type": "li",
+      "text": "Webhood may issue reminders through email and other available communication channels."
+    },
+    {
+      "type": "li",
+      "text": "Up to five (5) reminders may be issued."
+    },
+    {
+      "type": "p",
+      "text": "If no response is received for sixty (60) consecutive days:"
+    },
+    {
+      "type": "li",
+      "text": "The project shall be deemed abandoned."
+    },
+    {
+      "type": "li",
+      "text": "The project may be terminated by Webhood."
+    },
+    {
+      "type": "li",
+      "text": "All payments made shall be forfeited."
+    },
+    {
+      "type": "li",
+      "text": "No refund shall be issued."
+    },
+    {
+      "type": "p",
+      "text": "Restarting an abandoned project may require a new quotation and additional fees."
+    },
+    {
+      "type": "h2",
+      "text": "9. Scope Changes"
+    },
+    {
+      "type": "p",
+      "text": "Any request that exceeds the originally agreed scope shall be treated as a change request."
+    },
+    {
+      "type": "p",
+      "text": "Examples include:"
+    },
+    {
+      "type": "li",
+      "text": "Additional pages"
+    },
+    {
+      "type": "li",
+      "text": "New features"
+    },
+    {
+      "type": "li",
+      "text": "New integrations"
+    },
+    {
+      "type": "li",
+      "text": "Design revisions beyond agreed scope"
+    },
+    {
+      "type": "li",
+      "text": "Additional testing"
+    },
+    {
+      "type": "li",
+      "text": "Additional support"
+    },
+    {
+      "type": "p",
+      "text": "Scope changes may result in:"
+    },
+    {
+      "type": "li",
+      "text": "Additional costs"
+    },
+    {
+      "type": "li",
+      "text": "Revised timelines"
+    },
+    {
+      "type": "li",
+      "text": "New milestones"
+    },
+    {
+      "type": "p",
+      "text": "Webhood reserves the right to accept or reject change requests."
+    },
+    {
+      "type": "h2",
+      "text": "10. Revisions"
+    },
+    {
+      "type": "p",
+      "text": "Revision allowances shall depend upon:"
+    },
+    {
+      "type": "li",
+      "text": "Project scope"
+    },
+    {
+      "type": "li",
+      "text": "Project complexity"
+    },
+    {
+      "type": "li",
+      "text": "Project budget"
+    },
+    {
+      "type": "li",
+      "text": "Package selected"
+    },
+    {
+      "type": "p",
+      "text": "Any revisions beyond the agreed scope may be chargeable."
+    },
+    {
+      "type": "p",
+      "text": "Requests that materially alter previously approved work may be treated as new work and billed\n              separately."
+    },
+    {
+      "type": "h2",
+      "text": "11. Refund Policy Reference"
+    },
+    {
+      "type": "p",
+      "text": "Refund eligibility shall be governed by the Refund & Cancellation Policy."
+    },
+    {
+      "type": "p",
+      "text": "Unless otherwise stated:"
+    },
+    {
+      "type": "li",
+      "text": "Clients may request cancellation before work commences."
+    },
+    {
+      "type": "li",
+      "text": "Once design work has been approved by the Client, payments become non-refundable."
+    },
+    {
+      "type": "li",
+      "text": "Refunds shall not be available for completed milestones, delivered work, subscription services,\n                SaaS services, AI usage, consulting, or customized development already performed."
+    },
+    {
+      "type": "h2",
+      "text": "12. Intellectual Property Rights"
+    },
+    {
+      "type": "p",
+      "text": "Unless otherwise agreed in writing:"
+    },
+    {
+      "type": "p",
+      "text": "Upon full payment, the Client shall own the final project deliverables specifically created for that\n              Client."
+    },
+    {
+      "type": "p",
+      "text": "However, Webhood shall retain exclusive ownership of:"
+    },
+    {
+      "type": "li",
+      "text": "Proprietary frameworks"
+    },
+    {
+      "type": "li",
+      "text": "Internal systems"
+    },
+    {
+      "type": "li",
+      "text": "Reusable modules"
+    },
+    {
+      "type": "li",
+      "text": "Templates"
+    },
+    {
+      "type": "li",
+      "text": "APIs"
+    },
+    {
+      "type": "li",
+      "text": "Automation workflows"
+    },
+    {
+      "type": "li",
+      "text": "AI models"
+    },
+    {
+      "type": "li",
+      "text": "AI systems"
+    },
+    {
+      "type": "li",
+      "text": "Methodologies"
+    },
+    {
+      "type": "li",
+      "text": "Libraries"
+    },
+    {
+      "type": "li",
+      "text": "Software architecture"
+    },
+    {
+      "type": "li",
+      "text": "Internal development tools"
+    },
+    {
+      "type": "li",
+      "text": "SaaS platforms"
+    },
+    {
+      "type": "li",
+      "text": "Technical know-how"
+    },
+    {
+      "type": "p",
+      "text": "No transfer of ownership shall occur for such assets."
+    },
+    {
+      "type": "p",
+      "text": "Nothing in these Terms shall grant the Client ownership over Webhood's proprietary technology."
+    },
+    {
+      "type": "h2",
+      "text": "13. Portfolio Rights"
+    },
+    {
+      "type": "p",
+      "text": "Unless expressly restricted by a signed confidentiality agreement or written notice from the Client,\n              Webhood may:"
+    },
+    {
+      "type": "li",
+      "text": "Display completed work in its portfolio."
+    },
+    {
+      "type": "li",
+      "text": "Use screenshots of completed projects."
+    },
+    {
+      "type": "li",
+      "text": "Reference the Client's name."
+    },
+    {
+      "type": "li",
+      "text": "Reference the Client's logo."
+    },
+    {
+      "type": "li",
+      "text": "Reference project outcomes and case studies."
+    },
+    {
+      "type": "p",
+      "text": "Such usage shall be limited to promotional, educational, and marketing purposes."
+    },
+    {
+      "type": "h2",
+      "text": "14. Third-Party Services"
+    },
+    {
+      "type": "p",
+      "text": "Projects may depend upon third-party providers including:"
+    },
+    {
+      "type": "li",
+      "text": "Hosting providers"
+    },
+    {
+      "type": "li",
+      "text": "Domain registrars"
+    },
+    {
+      "type": "li",
+      "text": "Payment gateways"
+    },
+    {
+      "type": "li",
+      "text": "Cloud platforms"
+    },
+    {
+      "type": "li",
+      "text": "Social media platforms"
+    },
+    {
+      "type": "li",
+      "text": "Email providers"
+    },
+    {
+      "type": "li",
+      "text": "AI service providers"
+    },
+    {
+      "type": "li",
+      "text": "API providers"
+    },
+    {
+      "type": "p",
+      "text": "Webhood shall not be liable for:"
+    },
+    {
+      "type": "li",
+      "text": "Service interruptions"
+    },
+    {
+      "type": "li",
+      "text": "Provider outages"
+    },
+    {
+      "type": "li",
+      "text": "Account suspensions"
+    },
+    {
+      "type": "li",
+      "text": "API restrictions"
+    },
+    {
+      "type": "li",
+      "text": "Pricing changes"
+    },
+    {
+      "type": "li",
+      "text": "Provider policy changes"
+    },
+    {
+      "type": "li",
+      "text": "Data loss caused by third parties"
+    },
+    {
+      "type": "p",
+      "text": "Clients acknowledge that third-party services remain outside Webhood's control."
+    },
+    {
+      "type": "h2",
+      "text": "15. AI Services Disclaimer"
+    },
+    {
+      "type": "p",
+      "text": "Where Webhood provides AI-powered services, including AI assistants, AI chatbots, AI automation,\n              AI-generated content, AI analytics, or AI-driven workflows:"
+    },
+    {
+      "type": "li",
+      "text": "Outputs may contain inaccuracies."
+    },
+    {
+      "type": "li",
+      "text": "Outputs may require human review."
+    },
+    {
+      "type": "li",
+      "text": "Clients remain responsible for final decisions."
+    },
+    {
+      "type": "li",
+      "text": "Clients must independently verify critical information."
+    },
+    {
+      "type": "p",
+      "text": "Webhood does not guarantee the accuracy, completeness, or suitability of AI-generated outputs."
+    },
+    {
+      "type": "h2",
+      "text": "16. Limitation of Liability"
+    },
+    {
+      "type": "p",
+      "text": "To the maximum extent permitted by law:"
+    },
+    {
+      "type": "p",
+      "text": "Webhood's total liability arising from any claim shall not exceed the total amount paid by the Client\n              for the specific project, service, or subscription giving rise to the claim."
+    },
+    {
+      "type": "p",
+      "text": "Webhood shall not be liable for:"
+    },
+    {
+      "type": "li",
+      "text": "Loss of revenue"
+    },
+    {
+      "type": "li",
+      "text": "Loss of profits"
+    },
+    {
+      "type": "li",
+      "text": "Loss of opportunity"
+    },
+    {
+      "type": "li",
+      "text": "Loss of business"
+    },
+    {
+      "type": "li",
+      "text": "Data loss"
+    },
+    {
+      "type": "li",
+      "text": "Indirect damages"
+    },
+    {
+      "type": "li",
+      "text": "Consequential damages"
+    },
+    {
+      "type": "li",
+      "text": "Punitive damages"
+    },
+    {
+      "type": "li",
+      "text": "Special damages"
+    },
+    {
+      "type": "p",
+      "text": "Whether arising from contract, negligence, tort, or otherwise."
+    },
+    {
+      "type": "h2",
+      "text": "17. Governing Law"
+    },
+    {
+      "type": "p",
+      "text": "These Terms shall be governed by the laws of India."
+    },
+    {
+      "type": "p",
+      "text": "Any dispute arising out of or relating to these Terms shall be subject to the exclusive jurisdiction\n              of the courts located in Jamshedpur, Jharkhand, India."
+    },
+    {
+      "type": "h2",
+      "text": "18. Contact Information"
+    }
+  ],
+  "security-overview": [
+    {
+      "type": "h1",
+      "text": "Security Overview"
+    },
+    {
+      "type": "p",
+      "text": "Last Updated: June 15, 2026"
+    },
+    {
+      "type": "p",
+      "text": "Webhood Infotech is committed to maintaining commercially reasonable security practices designed to\n            protect client information, business data, software systems, and digital infrastructure. This Security\n            Overview provides a high-level summary of the security measures, practices, and responsibilities\n            associated with services provided by Webhood Infotech."
+    },
+    {
+      "type": "h2",
+      "text": "1. Introduction"
+    },
+    {
+      "type": "p",
+      "text": "Webhood Infotech is committed to maintaining commercially reasonable security practices designed to\n              protect client information, business data, software systems, and digital infrastructure."
+    },
+    {
+      "type": "p",
+      "text": "This Security Overview provides a high-level summary of the security measures, practices, and\n              responsibilities associated with services provided by Webhood Infotech."
+    },
+    {
+      "type": "p",
+      "text": "This document is intended for informational purposes only and does not create contractual obligations\n              beyond those explicitly stated in applicable agreements."
+    },
+    {
+      "type": "h2",
+      "text": "2. Security Principles"
+    },
+    {
+      "type": "p",
+      "text": "Webhood follows the following core security principles:"
+    },
+    {
+      "type": "h2",
+      "text": "3. Infrastructure Security"
+    },
+    {
+      "type": "p",
+      "text": "Depending upon project scope and hosting arrangements, Webhood may utilize:"
+    },
+    {
+      "type": "li",
+      "text": "Secure cloud infrastructure"
+    },
+    {
+      "type": "li",
+      "text": "Managed hosting providers"
+    },
+    {
+      "type": "li",
+      "text": "Access-controlled environments"
+    },
+    {
+      "type": "li",
+      "text": "Firewalls"
+    },
+    {
+      "type": "li",
+      "text": "SSL/TLS encryption"
+    },
+    {
+      "type": "li",
+      "text": "DNS protection services"
+    },
+    {
+      "type": "li",
+      "text": "Security monitoring tools"
+    },
+    {
+      "type": "p",
+      "text": "Infrastructure may be hosted directly by Webhood or by approved third-party providers."
+    },
+    {
+      "type": "h2",
+      "text": "4. Access Control"
+    },
+    {
+      "type": "p",
+      "text": "Access to systems and client environments is restricted to authorized personnel only."
+    },
+    {
+      "type": "p",
+      "text": "Security controls may include:"
+    },
+    {
+      "type": "li",
+      "text": "Password protection"
+    },
+    {
+      "type": "li",
+      "text": "Multi-factor authentication"
+    },
+    {
+      "type": "li",
+      "text": "Role-based access controls"
+    },
+    {
+      "type": "li",
+      "text": "Access logging"
+    },
+    {
+      "type": "li",
+      "text": "Permission management"
+    },
+    {
+      "type": "p",
+      "text": "Access rights are granted only as required for business purposes."
+    },
+    {
+      "type": "h2",
+      "text": "5. Data Protection"
+    },
+    {
+      "type": "p",
+      "text": "Webhood implements commercially reasonable measures to protect:"
+    },
+    {
+      "type": "li",
+      "text": "Client information"
+    },
+    {
+      "type": "li",
+      "text": "Project data"
+    },
+    {
+      "type": "li",
+      "text": "Account information"
+    },
+    {
+      "type": "li",
+      "text": "Communication records"
+    },
+    {
+      "type": "li",
+      "text": "Application data"
+    },
+    {
+      "type": "p",
+      "text": "Protection methods may include:"
+    },
+    {
+      "type": "li",
+      "text": "Encryption where applicable"
+    },
+    {
+      "type": "li",
+      "text": "Secure transmission protocols"
+    },
+    {
+      "type": "li",
+      "text": "Controlled access"
+    },
+    {
+      "type": "li",
+      "text": "Backup procedures"
+    },
+    {
+      "type": "h2",
+      "text": "6. Application Security"
+    },
+    {
+      "type": "p",
+      "text": "During software development and deployment, Webhood may implement:"
+    },
+    {
+      "type": "li",
+      "text": "Secure coding practices"
+    },
+    {
+      "type": "li",
+      "text": "Authentication controls"
+    },
+    {
+      "type": "li",
+      "text": "Authorization controls"
+    },
+    {
+      "type": "li",
+      "text": "Input validation"
+    },
+    {
+      "type": "li",
+      "text": "Session management"
+    },
+    {
+      "type": "li",
+      "text": "Security testing"
+    },
+    {
+      "type": "li",
+      "text": "Vulnerability mitigation"
+    },
+    {
+      "type": "p",
+      "text": "Security controls may vary based on project requirements and budget."
+    },
+    {
+      "type": "h2",
+      "text": "7. Backup and Recovery"
+    },
+    {
+      "type": "p",
+      "text": "Where applicable, backup mechanisms may include:"
+    },
+    {
+      "type": "li",
+      "text": "Automated backups"
+    },
+    {
+      "type": "li",
+      "text": "Manual backups"
+    },
+    {
+      "type": "li",
+      "text": "Cloud backups"
+    },
+    {
+      "type": "li",
+      "text": "Database backups"
+    },
+    {
+      "type": "p",
+      "text": "Backup frequency and retention periods depend upon:"
+    },
+    {
+      "type": "li",
+      "text": "Hosting provider"
+    },
+    {
+      "type": "li",
+      "text": "Infrastructure package"
+    },
+    {
+      "type": "li",
+      "text": "Support package"
+    },
+    {
+      "type": "li",
+      "text": "Service agreement"
+    },
+    {
+      "type": "p",
+      "text": "Backup availability does not guarantee successful recovery in all situations."
+    },
+    {
+      "type": "h2",
+      "text": "8. Monitoring and Incident Response"
+    },
+    {
+      "type": "p",
+      "text": "Webhood may monitor systems for:"
+    },
+    {
+      "type": "li",
+      "text": "Service disruptions"
+    },
+    {
+      "type": "li",
+      "text": "Security events"
+    },
+    {
+      "type": "li",
+      "text": "Unauthorized access attempts"
+    },
+    {
+      "type": "li",
+      "text": "Performance anomalies"
+    },
+    {
+      "type": "p",
+      "text": "When a security incident is identified, reasonable efforts may be undertaken to:"
+    },
+    {
+      "type": "li",
+      "text": "Investigate the issue"
+    },
+    {
+      "type": "li",
+      "text": "Contain risks"
+    },
+    {
+      "type": "li",
+      "text": "Restore services"
+    },
+    {
+      "type": "li",
+      "text": "Implement corrective actions"
+    },
+    {
+      "type": "h2",
+      "text": "9. Third-Party Providers"
+    },
+    {
+      "type": "p",
+      "text": "Services may rely upon third-party providers including:"
+    },
+    {
+      "type": "li",
+      "text": "Hosting providers"
+    },
+    {
+      "type": "li",
+      "text": "Cloud infrastructure providers"
+    },
+    {
+      "type": "li",
+      "text": "Domain registrars"
+    },
+    {
+      "type": "li",
+      "text": "Payment gateways"
+    },
+    {
+      "type": "li",
+      "text": "Email providers"
+    },
+    {
+      "type": "li",
+      "text": "AI providers"
+    },
+    {
+      "type": "li",
+      "text": "API providers"
+    },
+    {
+      "type": "p",
+      "text": "Webhood cannot guarantee the security, availability, or policies of third-party services."
+    },
+    {
+      "type": "h2",
+      "text": "10. Client Responsibilities"
+    },
+    {
+      "type": "p",
+      "text": "Clients are responsible for:"
+    },
+    {
+      "type": "li",
+      "text": "Maintaining strong passwords"
+    },
+    {
+      "type": "li",
+      "text": "Protecting credentials"
+    },
+    {
+      "type": "li",
+      "text": "Managing authorized users"
+    },
+    {
+      "type": "li",
+      "text": "Maintaining local backups where appropriate"
+    },
+    {
+      "type": "li",
+      "text": "Reporting security concerns promptly"
+    },
+    {
+      "type": "li",
+      "text": "Following security best practices"
+    },
+    {
+      "type": "p",
+      "text": "Clients remain responsible for actions performed using their accounts and credentials."
+    },
+    {
+      "type": "h2",
+      "text": "11. Security Limitations"
+    },
+    {
+      "type": "p",
+      "text": "No technology system can guarantee complete security."
+    },
+    {
+      "type": "p",
+      "text": "Accordingly, Webhood does not warrant that its services will be:"
+    },
+    {
+      "type": "li",
+      "text": "Completely secure"
+    },
+    {
+      "type": "li",
+      "text": "Error-free"
+    },
+    {
+      "type": "li",
+      "text": "Immune from cyberattacks"
+    },
+    {
+      "type": "li",
+      "text": "Immune from malware"
+    },
+    {
+      "type": "li",
+      "text": "Immune from data loss"
+    },
+    {
+      "type": "li",
+      "text": "Immune from unauthorized access"
+    },
+    {
+      "type": "p",
+      "text": "Users acknowledge the inherent risks associated with internet-based systems."
+    },
+    {
+      "type": "h2",
+      "text": "12. Responsible Disclosure"
+    },
+    {
+      "type": "p",
+      "text": "Individuals who discover potential security vulnerabilities are encouraged to report them responsibly\n              to:"
+    },
+    {
+      "type": "p",
+      "text": "support@webhoodinfotech.com"
+    },
+    {
+      "type": "p",
+      "text": "Webhood will review legitimate reports and take reasonable actions where appropriate."
+    },
+    {
+      "type": "h2",
+      "text": "13. Contact"
+    }
+  ],
+  "sla-agreement": [
+    {
+      "type": "h1",
+      "text": "Service Level Agreement"
+    },
+    {
+      "type": "p",
+      "text": "Last Updated: June 15, 2026"
+    },
+    {
+      "type": "p",
+      "text": "These Terms & Conditions govern the use of our website, products, software, SaaS platforms, AI\n            solutions, automation services, consulting services, mobile applications, and all other services\n            offered by Webhood Infotech. Please read them carefully before engaging our services."
+    },
+    {
+      "type": "h2",
+      "text": "1. Purpose"
+    },
+    {
+      "type": "p",
+      "text": "This Service Level Agreement (\"SLA\") defines the support, maintenance, response times, service commitments, and operational responsibilities applicable to services provided by Webhood Infotech (\"Webhood\", \"Company\", \"we\", \"our\", or \"us\")."
+    },
+    {
+      "type": "p",
+      "text": "This SLA applies only to clients who have purchased maintenance, support, \n              hosting management, software support, SaaS subscriptions, or other support-enabled services from Webhood.\n              This SLA does not automatically apply to all projects unless expressly included in a proposal, invoice, contract, maintenance package, subscription plan, or service agreement."
+    },
+    {
+      "type": "h2",
+      "text": "2. Business Information"
+    },
+    {
+      "type": "h2",
+      "text": "3. Support Channels"
+    },
+    {
+      "type": "p",
+      "text": "These Terms apply to, but are not limited to:"
+    },
+    {
+      "type": "li",
+      "text": "Email Support"
+    },
+    {
+      "type": "li",
+      "text": "Whatsapp"
+    },
+    {
+      "type": "li",
+      "text": "Phone"
+    },
+    {
+      "type": "li",
+      "text": "SaaS Products"
+    },
+    {
+      "type": "li",
+      "text": "Support Ticket Systems"
+    },
+    {
+      "type": "li",
+      "text": "Project Management Platforms"
+    },
+    {
+      "type": "li",
+      "text": "Client Portals"
+    },
+    {
+      "type": "li",
+      "text": "SAAS Dashboard"
+    },
+    {
+      "type": "p",
+      "text": "Webhood reserves the right to determine the primary support channel for each engagement."
+    },
+    {
+      "type": "h2",
+      "text": "4. Support Package Levels"
+    },
+    {
+      "type": "p",
+      "text": "Webhood may offer multiple support packages based on project scope,\n    technical complexity, operational requirements, and the applicable\n    commercial agreement."
+    },
+    {
+      "type": "p",
+      "text": "Specific support levels, coverage terms, service commitments, and\n    escalation procedures shall be defined within the applicable agreement,\n    proposal, statement of work, or service contract."
+    },
+    {
+      "type": "h2",
+      "text": "5. Response Time Commitments"
+    },
+    {
+      "type": "p",
+      "text": "Response times refer solely to the acknowledgement of support requests and\n    should not be interpreted as guaranteed resolution periods. Actual\n    resolution timelines may vary depending upon issue severity, complexity,\n    third-party dependencies, and operational circumstances."
+    },
+    {
+      "type": "p",
+      "text": "Unless otherwise specified in writing, these response commitments shall\n    apply only during applicable business hours and in accordance with the\n    support package selected by the Client."
+    },
+    {
+      "type": "h2",
+      "text": "6. Severity Classification"
+    },
+    {
+      "type": "p",
+      "text": "Support requests may be prioritized according to their operational impact and urgency."
+    },
+    {
+      "type": "li",
+      "text": "Website unavailable"
+    },
+    {
+      "type": "li",
+      "text": "Application unavailable"
+    },
+    {
+      "type": "li",
+      "text": "Production environment failure"
+    },
+    {
+      "type": "li",
+      "text": "Payment processing failure"
+    },
+    {
+      "type": "li",
+      "text": "Security incident causing operational impact"
+    },
+    {
+      "type": "li",
+      "text": "Major feature malfunction"
+    },
+    {
+      "type": "li",
+      "text": "Core business functionality affected"
+    },
+    {
+      "type": "li",
+      "text": "Significant user impact"
+    },
+    {
+      "type": "li",
+      "text": "Partial functionality issues"
+    },
+    {
+      "type": "li",
+      "text": "Non-critical defects"
+    },
+    {
+      "type": "li",
+      "text": "Workflow disruptions"
+    },
+    {
+      "type": "li",
+      "text": "Cosmetic issues"
+    },
+    {
+      "type": "li",
+      "text": "Minor enhancements"
+    },
+    {
+      "type": "li",
+      "text": "Content corrections"
+    },
+    {
+      "type": "li",
+      "text": "General inquiries"
+    },
+    {
+      "type": "h2",
+      "text": "7. Resolution Times"
+    },
+    {
+      "type": "p",
+      "text": "Webhood does not guarantee specific resolution times for support requests."
+    },
+    {
+      "type": "p",
+      "text": "Actual resolution depends upon:"
+    },
+    {
+      "type": "li",
+      "text": "Issue complexity"
+    },
+    {
+      "type": "li",
+      "text": "Scope of investigation"
+    },
+    {
+      "type": "li",
+      "text": "Availability of information"
+    },
+    {
+      "type": "li",
+      "text": "Third-party dependencies"
+    },
+    {
+      "type": "li",
+      "text": "Hosting providers"
+    },
+    {
+      "type": "li",
+      "text": "Software vendors"
+    },
+    {
+      "type": "li",
+      "text": "API providers"
+    },
+    {
+      "type": "li",
+      "text": "Security considerations"
+    },
+    {
+      "type": "p",
+      "text": "Response time commitments are acknowledgement targets only and shall not\n    be interpreted as guarantees of issue resolution."
+    },
+    {
+      "type": "h2",
+      "text": "8. Maintenance Coverage"
+    },
+    {
+      "type": "p",
+      "text": "Maintenance services may include:"
+    },
+    {
+      "type": "li",
+      "text": "Bug fixes"
+    },
+    {
+      "type": "li",
+      "text": "Security updates"
+    },
+    {
+      "type": "li",
+      "text": "Software updates"
+    },
+    {
+      "type": "li",
+      "text": "Plugin updates"
+    },
+    {
+      "type": "li",
+      "text": "System monitoring"
+    },
+    {
+      "type": "li",
+      "text": "Technical support"
+    },
+    {
+      "type": "li",
+      "text": "Performance optimization"
+    },
+    {
+      "type": "li",
+      "text": "Backup monitoring"
+    },
+    {
+      "type": "p",
+      "text": "Coverage depends upon the support package purchased and the applicable\n    service agreement."
+    },
+    {
+      "type": "h2",
+      "text": "9. Warranty Coverage"
+    },
+    {
+      "type": "p",
+      "text": "Warranty periods may range from:"
+    },
+    {
+      "type": "li",
+      "text": "1 Year"
+    },
+    {
+      "type": "li",
+      "text": "2 Years"
+    },
+    {
+      "type": "li",
+      "text": "3 Years"
+    },
+    {
+      "type": "li",
+      "text": "5 Years"
+    },
+    {
+      "type": "p",
+      "text": "Warranty duration may depend upon:"
+    },
+    {
+      "type": "li",
+      "text": "Project scope"
+    },
+    {
+      "type": "li",
+      "text": "Project budget"
+    },
+    {
+      "type": "li",
+      "text": "Package selected"
+    },
+    {
+      "type": "li",
+      "text": "Written agreement"
+    },
+    {
+      "type": "p",
+      "text": "Warranty eligibility shall be determined solely by the applicable proposal,\n    invoice, quotation, or service agreement."
+    },
+    {
+      "type": "h2",
+      "text": "10. What Warranty Covers"
+    },
+    {
+      "type": "p",
+      "text": "Warranty coverage generally applies to:"
+    },
+    {
+      "type": "li",
+      "text": "Development defects"
+    },
+    {
+      "type": "li",
+      "text": "Coding errors"
+    },
+    {
+      "type": "li",
+      "text": "Functional issues directly caused by Webhood's implementation"
+    },
+    {
+      "type": "li",
+      "text": "Software behavior inconsistent with approved specifications"
+    },
+    {
+      "type": "p",
+      "text": "Warranty coverage is limited to the correction of qualifying defects\n    identified during the applicable warranty period."
+    },
+    {
+      "type": "h2",
+      "text": "11. What Warranty Does Not Cover"
+    },
+    {
+      "type": "p",
+      "text": "Warranty coverage does not extend to matters outside the scope of qualifying defects."
+    },
+    {
+      "type": "p",
+      "text": "Examples include:"
+    },
+    {
+      "type": "li",
+      "text": "New features"
+    },
+    {
+      "type": "li",
+      "text": "Scope expansion"
+    },
+    {
+      "type": "li",
+      "text": "Design changes"
+    },
+    {
+      "type": "li",
+      "text": "Content updates"
+    },
+    {
+      "type": "li",
+      "text": "User errors"
+    },
+    {
+      "type": "li",
+      "text": "Third-party failures"
+    },
+    {
+      "type": "li",
+      "text": "Hosting issues"
+    },
+    {
+      "type": "li",
+      "text": "Domain issues"
+    },
+    {
+      "type": "li",
+      "text": "API changes"
+    },
+    {
+      "type": "li",
+      "text": "Browser updates"
+    },
+    {
+      "type": "li",
+      "text": "Platform policy changes"
+    },
+    {
+      "type": "li",
+      "text": "Search engine changes"
+    },
+    {
+      "type": "li",
+      "text": "Security breaches caused by third parties"
+    },
+    {
+      "type": "li",
+      "text": "Unauthorized modifications"
+    },
+    {
+      "type": "li",
+      "text": "Client modifications"
+    },
+    {
+      "type": "li",
+      "text": "Force majeure events"
+    },
+    {
+      "type": "p",
+      "text": "Requests relating to the above may be treated as additional work and may incur separate charges."
+    },
+    {
+      "type": "h2",
+      "text": "12. Bug Fix Policy"
+    },
+    {
+      "type": "p",
+      "text": "A bug shall generally mean a reproducible defect causing software behavior\n    that differs from approved functionality or agreed specifications."
+    },
+    {
+      "type": "p",
+      "text": "Bug fixes included within applicable support packages shall be performed\n    without additional charges when covered under the relevant warranty terms."
+    },
+    {
+      "type": "p",
+      "text": "Webhood reserves the sole right to determine whether a reported issue\n    qualifies as a defect eligible for bug-fix coverage."
+    },
+    {
+      "type": "h2",
+      "text": "13. Feature Requests"
+    },
+    {
+      "type": "p",
+      "text": "Feature requests are not considered support issues or warranty claims."
+    },
+    {
+      "type": "p",
+      "text": "Examples include:"
+    },
+    {
+      "type": "li",
+      "text": "New pages"
+    },
+    {
+      "type": "li",
+      "text": "New modules"
+    },
+    {
+      "type": "li",
+      "text": "New integrations"
+    },
+    {
+      "type": "li",
+      "text": "Workflow changes"
+    },
+    {
+      "type": "li",
+      "text": "Automation enhancements"
+    },
+    {
+      "type": "li",
+      "text": "Reporting enhancements"
+    },
+    {
+      "type": "p",
+      "text": "Such requests shall be evaluated independently and may be subject to\n    separate quotations, revised timelines, and additional charges."
+    },
+    {
+      "type": "h2",
+      "text": "14. Hosting Support"
+    },
+    {
+      "type": "p",
+      "text": "Where Webhood provides or manages hosting-related services, support may include:"
+    },
+    {
+      "type": "li",
+      "text": "Basic server monitoring"
+    },
+    {
+      "type": "li",
+      "text": "Deployment assistance"
+    },
+    {
+      "type": "li",
+      "text": "Backup management"
+    },
+    {
+      "type": "li",
+      "text": "DNS assistance"
+    },
+    {
+      "type": "li",
+      "text": "Technical troubleshooting"
+    },
+    {
+      "type": "p",
+      "text": "Webhood does not guarantee uninterrupted hosting availability or the\n    continuous operation of third-party infrastructure."
+    },
+    {
+      "type": "p",
+      "text": "Hosting providers remain solely responsible for infrastructure performance,\n    service availability, and platform-level incidents beyond Webhood's control."
+    },
+    {
+      "type": "h2",
+      "text": "15. Domain Support"
+    },
+    {
+      "type": "p",
+      "text": "Where Webhood assists with domain-related matters, support may include:"
+    },
+    {
+      "type": "li",
+      "text": "Registration assistance"
+    },
+    {
+      "type": "li",
+      "text": "DNS configuration"
+    },
+    {
+      "type": "li",
+      "text": "Renewal reminders"
+    },
+    {
+      "type": "li",
+      "text": "Technical guidance"
+    },
+    {
+      "type": "p",
+      "text": "Clients remain responsible for maintaining accurate ownership details,\n    registrant information, and timely renewal payments unless otherwise agreed\n    in writing."
+    },
+    {
+      "type": "p",
+      "text": "Webhood shall not be responsible for losses arising from expired domains,\n    incorrect ownership records, registrar actions, or failures attributable to\n    third-party domain service providers."
+    },
+    {
+      "type": "h2",
+      "text": "16. Backups"
+    },
+    {
+      "type": "p",
+      "text": "Backup availability depends upon the infrastructure and services selected by the Client."
+    },
+    {
+      "type": "p",
+      "text": "Factors affecting backup availability may include:"
+    },
+    {
+      "type": "li",
+      "text": "Hosting provider"
+    },
+    {
+      "type": "li",
+      "text": "Infrastructure package"
+    },
+    {
+      "type": "li",
+      "text": "Support package"
+    },
+    {
+      "type": "p",
+      "text": "While Webhood may maintain backups where applicable, restoration success\n    cannot be guaranteed in all circumstances."
+    },
+    {
+      "type": "p",
+      "text": "Clients are strongly encouraged to maintain independent backups of all\n    important data, content, databases, and business records."
+    },
+    {
+      "type": "h2",
+      "text": "17. Security Monitoring"
+    },
+    {
+      "type": "p",
+      "text": "Where included within the purchased package, Webhood may provide:"
+    },
+    {
+      "type": "li",
+      "text": "Vulnerability monitoring"
+    },
+    {
+      "type": "li",
+      "text": "Security updates"
+    },
+    {
+      "type": "li",
+      "text": "Threat monitoring"
+    },
+    {
+      "type": "li",
+      "text": "Malware checks"
+    },
+    {
+      "type": "p",
+      "text": "However, no system can guarantee complete protection against:"
+    },
+    {
+      "type": "li",
+      "text": "Hacking"
+    },
+    {
+      "type": "li",
+      "text": "Malware"
+    },
+    {
+      "type": "li",
+      "text": "DDoS attacks"
+    },
+    {
+      "type": "li",
+      "text": "Zero-day vulnerabilities"
+    },
+    {
+      "type": "li",
+      "text": "Human error"
+    },
+    {
+      "type": "li",
+      "text": "Third-party breaches"
+    },
+    {
+      "type": "p",
+      "text": "Clients acknowledge that cybersecurity risks cannot be entirely eliminated,\n    and Webhood does not guarantee absolute security."
+    },
+    {
+      "type": "h2",
+      "text": "18. Third-Party Services"
+    },
+    {
+      "type": "p",
+      "text": "Projects and support services may depend upon external providers including:"
+    },
+    {
+      "type": "li",
+      "text": "Payment gateways"
+    },
+    {
+      "type": "li",
+      "text": "Cloud platforms"
+    },
+    {
+      "type": "li",
+      "text": "Hosting providers"
+    },
+    {
+      "type": "li",
+      "text": "Email providers"
+    },
+    {
+      "type": "li",
+      "text": "AI providers"
+    },
+    {
+      "type": "li",
+      "text": "Social media platforms"
+    },
+    {
+      "type": "li",
+      "text": "API providers"
+    },
+    {
+      "type": "p",
+      "text": "Webhood shall not be liable for downtime, service interruptions,\n    suspensions, restrictions, pricing changes, policy modifications,\n    or failures caused by third-party services."
+    },
+    {
+      "type": "p",
+      "text": "Clients acknowledge that such services operate independently and remain\n    outside Webhood's reasonable control."
+    },
+    {
+      "type": "h2",
+      "text": "19. Scheduled Maintenance"
+    },
+    {
+      "type": "p",
+      "text": "Webhood may perform scheduled maintenance activities to ensure the\n    continued reliability, security, and performance of supported systems."
+    },
+    {
+      "type": "p",
+      "text": "Maintenance activities may include:"
+    },
+    {
+      "type": "li",
+      "text": "Updates"
+    },
+    {
+      "type": "li",
+      "text": "Security patches"
+    },
+    {
+      "type": "li",
+      "text": "Infrastructure improvements"
+    },
+    {
+      "type": "li",
+      "text": "Platform upgrades"
+    },
+    {
+      "type": "p",
+      "text": "Such maintenance activities may temporarily affect service availability."
+    },
+    {
+      "type": "p",
+      "text": "Reasonable efforts shall be made to minimize disruptions and perform\n    maintenance during appropriate service windows whenever practicable."
+    },
+    {
+      "type": "h2",
+      "text": "20. Emergency Maintenance"
+    },
+    {
+      "type": "p",
+      "text": "Webhood reserves the right to perform emergency maintenance without prior\n    notice where reasonably necessary to protect the integrity, availability,\n    or security of supported systems."
+    },
+    {
+      "type": "p",
+      "text": "Emergency maintenance may be undertaken to:"
+    },
+    {
+      "type": "li",
+      "text": "Protect systems"
+    },
+    {
+      "type": "li",
+      "text": "Resolve security risks"
+    },
+    {
+      "type": "li",
+      "text": "Prevent data loss"
+    },
+    {
+      "type": "li",
+      "text": "Restore operational stability"
+    },
+    {
+      "type": "p",
+      "text": "Where feasible, affected Clients may be informed following completion of\n    emergency maintenance activities."
+    },
+    {
+      "type": "h2",
+      "text": "21. SaaS Platform Availability"
+    },
+    {
+      "type": "p",
+      "text": "Where Webhood operates SaaS platforms, reasonable efforts shall be made\n    to maintain service availability and reliability."
+    },
+    {
+      "type": "p",
+      "text": "However, Webhood does not guarantee:"
+    },
+    {
+      "type": "li",
+      "text": "Continuous uptime"
+    },
+    {
+      "type": "li",
+      "text": "Error-free operation"
+    },
+    {
+      "type": "li",
+      "text": "Uninterrupted access"
+    },
+    {
+      "type": "p",
+      "text": "Availability may be affected by maintenance activities, software upgrades,\n    infrastructure issues, security incidents, or disruptions involving\n    third-party providers."
+    },
+    {
+      "type": "h2",
+      "text": "22. Client Responsibilities"
+    },
+    {
+      "type": "p",
+      "text": "To facilitate effective support delivery, Clients shall:"
+    },
+    {
+      "type": "li",
+      "text": "Report issues promptly"
+    },
+    {
+      "type": "li",
+      "text": "Provide required information"
+    },
+    {
+      "type": "li",
+      "text": "Cooperate during troubleshooting"
+    },
+    {
+      "type": "li",
+      "text": "Maintain account security"
+    },
+    {
+      "type": "li",
+      "text": "Maintain backups where appropriate"
+    },
+    {
+      "type": "li",
+      "text": "Avoid unauthorized modifications"
+    },
+    {
+      "type": "p",
+      "text": "Failure to cooperate or provide necessary information may affect response\n    quality, support timelines, and issue resolution efforts."
+    },
+    {
+      "type": "h2",
+      "text": "23. Suspension of Services"
+    },
+    {
+      "type": "p",
+      "text": "Webhood reserves the right to suspend services where:"
+    },
+    {
+      "type": "li",
+      "text": "Payments remain overdue"
+    },
+    {
+      "type": "li",
+      "text": "Abuse occurs"
+    },
+    {
+      "type": "li",
+      "text": "Security risks exist"
+    },
+    {
+      "type": "li",
+      "text": "Legal concerns arise"
+    },
+    {
+      "type": "li",
+      "text": "Contract violations occur"
+    },
+    {
+      "type": "p",
+      "text": "Service suspension shall remain in effect until the underlying issue has\n    been satisfactorily resolved."
+    },
+    {
+      "type": "p",
+      "text": "Suspension of services shall not create any obligation for refunds,\n    credits, or compensation unless otherwise required by law."
+    },
+    {
+      "type": "h2",
+      "text": "24. Limitation of Liability"
+    },
+    {
+      "type": "p",
+      "text": "To the maximum extent permitted by applicable law, Webhood's total\n    liability arising under this Service Level Agreement shall never exceed\n    the amount paid by the Client for the applicable service or support package."
+    },
+    {
+      "type": "p",
+      "text": "Webhood shall not be liable for:"
+    },
+    {
+      "type": "li",
+      "text": "Lost profits"
+    },
+    {
+      "type": "li",
+      "text": "Lost business opportunities"
+    },
+    {
+      "type": "li",
+      "text": "Revenue loss"
+    },
+    {
+      "type": "li",
+      "text": "Data loss"
+    },
+    {
+      "type": "li",
+      "text": "Downtime-related losses"
+    },
+    {
+      "type": "li",
+      "text": "Indirect damages"
+    },
+    {
+      "type": "li",
+      "text": "Consequential damages"
+    },
+    {
+      "type": "li",
+      "text": "Special damages"
+    },
+    {
+      "type": "p",
+      "text": "The foregoing limitations shall apply regardless of the legal theory upon\n    which any claim is based."
+    },
+    {
+      "type": "h2",
+      "text": "25. Force Majeure"
+    },
+    {
+      "type": "p",
+      "text": "Webhood shall not be liable for delays, interruptions, or failures in\n    performance resulting from events beyond its reasonable control."
+    },
+    {
+      "type": "p",
+      "text": "Such events may include:"
+    },
+    {
+      "type": "li",
+      "text": "Natural disasters"
+    },
+    {
+      "type": "li",
+      "text": "Power failures"
+    },
+    {
+      "type": "li",
+      "text": "Internet outages"
+    },
+    {
+      "type": "li",
+      "text": "Cyberattacks"
+    },
+    {
+      "type": "li",
+      "text": "Government actions"
+    },
+    {
+      "type": "li",
+      "text": "War or armed conflict"
+    },
+    {
+      "type": "li",
+      "text": "Labor disputes"
+    },
+    {
+      "type": "li",
+      "text": "Pandemic events"
+    },
+    {
+      "type": "p",
+      "text": "Obligations affected by such circumstances shall be suspended for the\n    duration of the force majeure event."
+    },
+    {
+      "type": "h2",
+      "text": "26. Modifications"
+    },
+    {
+      "type": "p",
+      "text": "Webhood reserves the right to update or modify this Service Level\n    Agreement from time to time."
+    },
+    {
+      "type": "p",
+      "text": "Updated versions shall become effective upon publication unless otherwise\n    specified within the revised document."
+    },
+    {
+      "type": "p",
+      "text": "Continued use of Webhood's services following such updates shall constitute\n    acceptance of the revised terms."
+    },
+    {
+      "type": "h2",
+      "text": "27. Governing Law"
+    },
+    {
+      "type": "p",
+      "text": "This Service Level Agreement shall be governed by and construed in\n    accordance with the laws of India."
+    },
+    {
+      "type": "p",
+      "text": "Any dispute, claim, or controversy arising out of or relating to this\n    Agreement shall fall under the exclusive jurisdiction of the competent\n    courts located in Jamshedpur, Jharkhand, India."
+    },
+    {
+      "type": "h2",
+      "text": "28. Contact Information"
+    }
+  ],
+  "acceptable-use-policy": [
+    {
+      "type": "h1",
+      "text": "Acceptable Use Policy"
+    },
+    {
+      "type": "p",
+      "text": "Last Updated: June 15, 2026"
+    },
+    {
+      "type": "p",
+      "text": "This Acceptable Use Policy (\"AUP\") governs the use of all products,\n             services, software, SaaS platforms, AI systems, automation tools, websites, applications, \n             APIs, and digital solutions operated by Webhood Infotech.\n             All users, clients, subscribers, partners, and account holders must comply with this Policy."
+    },
+    {
+      "type": "h2",
+      "text": "1. Introduction"
+    },
+    {
+      "type": "p",
+      "text": "This Acceptable Use Policy (\"AUP\") governs the use of all products,\n    services, software, SaaS platforms, AI systems, automation tools,\n    websites, applications, APIs, and digital solutions operated by\n    Webhood Infotech."
+    },
+    {
+      "type": "p",
+      "text": "All users, clients, subscribers, partners, and account holders must\n    comply with this Policy when accessing or using any Webhood services."
+    },
+    {
+      "type": "h2",
+      "text": "2. Permitted Use"
+    },
+    {
+      "type": "p",
+      "text": "Users may use Webhood services only for lawful business and personal\n    purposes."
+    },
+    {
+      "type": "p",
+      "text": "All usage must comply with:"
+    },
+    {
+      "type": "li",
+      "text": "Applicable laws"
+    },
+    {
+      "type": "li",
+      "text": "Industry regulations"
+    },
+    {
+      "type": "li",
+      "text": "Contractual obligations"
+    },
+    {
+      "type": "li",
+      "text": "Platform rules"
+    },
+    {
+      "type": "h2",
+      "text": "3. Prohibited Activities"
+    },
+    {
+      "type": "p",
+      "text": "Users shall not use Webhood services to:"
+    },
+    {
+      "type": "li",
+      "text": "Violate laws"
+    },
+    {
+      "type": "li",
+      "text": "Commit fraud"
+    },
+    {
+      "type": "li",
+      "text": "Conduct phishing activities"
+    },
+    {
+      "type": "li",
+      "text": "Distribute malware"
+    },
+    {
+      "type": "li",
+      "text": "Distribute ransomware"
+    },
+    {
+      "type": "li",
+      "text": "Conduct cyberattacks"
+    },
+    {
+      "type": "li",
+      "text": "Engage in identity theft"
+    },
+    {
+      "type": "li",
+      "text": "Facilitate illegal activities"
+    },
+    {
+      "type": "li",
+      "text": "Infringe intellectual property rights"
+    },
+    {
+      "type": "li",
+      "text": "Circumvent security controls"
+    },
+    {
+      "type": "h2",
+      "text": "4. Email and Messaging Abuse"
+    },
+    {
+      "type": "p",
+      "text": "Users shall not use Webhood systems for:"
+    },
+    {
+      "type": "li",
+      "text": "Spam campaigns"
+    },
+    {
+      "type": "li",
+      "text": "Unsolicited bulk messaging"
+    },
+    {
+      "type": "li",
+      "text": "Deceptive communications"
+    },
+    {
+      "type": "li",
+      "text": "Misleading outreach"
+    },
+    {
+      "type": "li",
+      "text": "Fraudulent promotions"
+    },
+    {
+      "type": "li",
+      "text": "Illegal marketing practices"
+    },
+    {
+      "type": "p",
+      "text": "Users are solely responsible for obtaining all required consents,\n    permissions, and authorizations before sending communications through\n    any Webhood platform or service."
+    },
+    {
+      "type": "h2",
+      "text": "5. AI Services Usage"
+    },
+    {
+      "type": "p",
+      "text": "Users shall not use AI-powered services to:"
+    },
+    {
+      "type": "li",
+      "text": "Generate illegal content"
+    },
+    {
+      "type": "li",
+      "text": "Conduct fraud"
+    },
+    {
+      "type": "li",
+      "text": "Misrepresent identities"
+    },
+    {
+      "type": "li",
+      "text": "Harass individuals"
+    },
+    {
+      "type": "li",
+      "text": "Circumvent laws"
+    },
+    {
+      "type": "li",
+      "text": "Create malicious software"
+    },
+    {
+      "type": "li",
+      "text": "Violate intellectual property rights"
+    },
+    {
+      "type": "p",
+      "text": "Users remain solely responsible for all content generated, published,\n    distributed, or utilized through their use of AI systems and services."
+    },
+    {
+      "type": "h2",
+      "text": "6. Data Protection Responsibilities"
+    },
+    {
+      "type": "p",
+      "text": "Users shall not upload:"
+    },
+    {
+      "type": "li",
+      "text": "Data obtained unlawfully"
+    },
+    {
+      "type": "li",
+      "text": "Stolen information"
+    },
+    {
+      "type": "li",
+      "text": "Unauthorized customer lists"
+    },
+    {
+      "type": "li",
+      "text": "Personal information without legal basis"
+    },
+    {
+      "type": "li",
+      "text": "Information violating privacy laws"
+    },
+    {
+      "type": "p",
+      "text": "Users warrant that they possess all necessary rights, permissions,\n    authorizations, and legal bases required to process and submit any\n    information through Webhood services."
+    },
+    {
+      "type": "h2",
+      "text": "7. Security Violations"
+    },
+    {
+      "type": "p",
+      "text": "The following activities are strictly prohibited:"
+    },
+    {
+      "type": "li",
+      "text": "Unauthorized access attempts"
+    },
+    {
+      "type": "li",
+      "text": "Password attacks"
+    },
+    {
+      "type": "li",
+      "text": "Credential stuffing"
+    },
+    {
+      "type": "li",
+      "text": "Port scanning"
+    },
+    {
+      "type": "li",
+      "text": "Security probing"
+    },
+    {
+      "type": "li",
+      "text": "Circumvention of authentication systems"
+    },
+    {
+      "type": "li",
+      "text": "Reverse engineering security mechanisms"
+    },
+    {
+      "type": "p",
+      "text": "These activities are prohibited unless expressly authorized in writing\n      by Webhood Infotech."
+    },
+    {
+      "type": "h2",
+      "text": "8. Resource Abuse"
+    },
+    {
+      "type": "p",
+      "text": "Users shall not:"
+    },
+    {
+      "type": "li",
+      "text": "Interfere with system performance"
+    },
+    {
+      "type": "li",
+      "text": "Abuse APIs"
+    },
+    {
+      "type": "li",
+      "text": "Generate excessive traffic"
+    },
+    {
+      "type": "li",
+      "text": "Overload infrastructure"
+    },
+    {
+      "type": "li",
+      "text": "Attempt denial-of-service activities"
+    },
+    {
+      "type": "p",
+      "text": "Webhood reserves the right to implement reasonable usage limitations,\n    rate limits, and resource controls to maintain platform stability and\n    service quality."
+    },
+    {
+      "type": "h2",
+      "text": "9. Intellectual Property"
+    },
+    {
+      "type": "p",
+      "text": "Users shall not:"
+    },
+    {
+      "type": "li",
+      "text": "Copy proprietary software"
+    },
+    {
+      "type": "li",
+      "text": "Resell services without authorization"
+    },
+    {
+      "type": "li",
+      "text": "Distribute protected materials"
+    },
+    {
+      "type": "li",
+      "text": "Misappropriate intellectual property"
+    },
+    {
+      "type": "p",
+      "text": "All Webhood intellectual property, including software, content,\n    trademarks, branding, designs, documentation, and proprietary systems,\n    remains protected under applicable intellectual property laws."
+    },
+    {
+      "type": "h2",
+      "text": "10. Investigations"
+    },
+    {
+      "type": "p",
+      "text": "Webhood reserves the right to investigate suspected violations of this\n    Acceptable Use Policy."
+    },
+    {
+      "type": "p",
+      "text": "Users agree to cooperate with reasonable investigations relating to\n    abuse, security incidents, legal compliance, unauthorized activities,\n    or platform misuse."
+    },
+    {
+      "type": "h2",
+      "text": "11. Enforcement"
+    },
+    {
+      "type": "p",
+      "text": "Where violations occur, Webhood may:"
+    },
+    {
+      "type": "li",
+      "text": "Issue warnings"
+    },
+    {
+      "type": "li",
+      "text": "Suspend accounts"
+    },
+    {
+      "type": "li",
+      "text": "Restrict features"
+    },
+    {
+      "type": "li",
+      "text": "Remove content"
+    },
+    {
+      "type": "li",
+      "text": "Terminate services"
+    },
+    {
+      "type": "li",
+      "text": "Report unlawful activity to authorities"
+    },
+    {
+      "type": "p",
+      "text": "Enforcement actions may be taken without prior notice where necessary\n    to protect users, systems, services, or legal interests."
+    },
+    {
+      "type": "h2",
+      "text": "12. No Refunds"
+    },
+    {
+      "type": "p",
+      "text": "Suspension, restriction, or termination of services resulting from\n    violations of this Policy shall not create any entitlement to refunds,\n    credits, reimbursements, or compensation."
+    },
+    {
+      "type": "p",
+      "text": "Policy violations do not entitle users to refunds, service credits,\n      or other forms of compensation."
+    },
+    {
+      "type": "h2",
+      "text": "13. Reporting Violations"
+    },
+    {
+      "type": "p",
+      "text": "Suspected violations of this Policy may be reported to:"
+    },
+    {
+      "type": "p",
+      "text": "Webhood will review submitted reports and take appropriate action where\n    warranted, subject to applicable laws, contractual obligations, and\n    internal policies."
+    },
+    {
+      "type": "h2",
+      "text": "14. Governing Law"
+    },
+    {
+      "type": "p",
+      "text": "This Acceptable Use Policy shall be governed by and interpreted in\n    accordance with the laws of India."
+    },
+    {
+      "type": "p",
+      "text": "Any disputes, claims, or legal proceedings arising out of or relating\n    to this Policy shall be subject to the exclusive jurisdiction of the\n    courts located in Jamshedpur, Jharkhand, India."
+    },
+    {
+      "type": "h2",
+      "text": "14. Contact"
+    },
+    {
+      "type": "p",
+      "text": "By using Webhood services, users acknowledge and agree to comply\n    with this Acceptable Use Policy."
+    }
+  ],
+  "cookie-policy": [
+    {
+      "type": "h1",
+      "text": "Cookie Policy"
+    },
+    {
+      "type": "p",
+      "text": "Last Updated: June 15, 2026"
+    },
+    {
+      "type": "p",
+      "text": "This Cookie Policy explains how Webhood Infotech uses cookies and similar technologies on its websites,\n                applications, software platforms, and digital services.\n                By continuing to use our services, you consent to the use of cookies as described in this Policy."
+    },
+    {
+      "type": "h2",
+      "text": "1. Introduction"
+    },
+    {
+      "type": "p",
+      "text": "This Cookie Policy explains how Webhood Infotech uses cookies and\n    similar technologies on its websites, applications, software\n    platforms, and digital services."
+    },
+    {
+      "type": "p",
+      "text": "By continuing to use our services, you consent to the use of cookies\n    as described in this Policy."
+    },
+    {
+      "type": "h2",
+      "text": "2. What Are Cookies?"
+    },
+    {
+      "type": "p",
+      "text": "Cookies are small text files stored on a user's device when visiting\n    a website."
+    },
+    {
+      "type": "p",
+      "text": "Cookies help websites:"
+    },
+    {
+      "type": "li",
+      "text": "Function properly"
+    },
+    {
+      "type": "li",
+      "text": "Remember preferences"
+    },
+    {
+      "type": "li",
+      "text": "Improve performance"
+    },
+    {
+      "type": "li",
+      "text": "Enhance user experiences"
+    },
+    {
+      "type": "li",
+      "text": "Analyze visitor behavior"
+    },
+    {
+      "type": "h2",
+      "text": "3. Types of Cookies We Use"
+    },
+    {
+      "type": "h3",
+      "text": "Essential Cookies"
+    },
+    {
+      "type": "p",
+      "text": "These cookies are necessary for website functionality."
+    },
+    {
+      "type": "p",
+      "text": "Examples include:"
+    },
+    {
+      "type": "li",
+      "text": "Login authentication"
+    },
+    {
+      "type": "li",
+      "text": "Session management"
+    },
+    {
+      "type": "li",
+      "text": "Security controls"
+    },
+    {
+      "type": "li",
+      "text": "Form submissions"
+    },
+    {
+      "type": "p",
+      "text": "Disabling these cookies may affect website functionality."
+    },
+    {
+      "type": "h2",
+      "text": "4. Analytics Cookies"
+    },
+    {
+      "type": "p",
+      "text": "Analytics cookies help us understand:"
+    },
+    {
+      "type": "li",
+      "text": "Website traffic"
+    },
+    {
+      "type": "li",
+      "text": "User behavior"
+    },
+    {
+      "type": "li",
+      "text": "Popular content"
+    },
+    {
+      "type": "li",
+      "text": "Performance metrics"
+    },
+    {
+      "type": "p",
+      "text": "Examples may include:"
+    },
+    {
+      "type": "li",
+      "text": "Google Analytics"
+    },
+    {
+      "type": "li",
+      "text": "Microsoft Clarity"
+    },
+    {
+      "type": "li",
+      "text": "Search analytics tools"
+    },
+    {
+      "type": "h2",
+      "text": "5. Functional Cookies"
+    },
+    {
+      "type": "p",
+      "text": "Functional cookies help improve the user experience by remembering\n    preferences and settings across visits."
+    },
+    {
+      "type": "p",
+      "text": "These cookies may remember:"
+    },
+    {
+      "type": "li",
+      "text": "User preferences"
+    },
+    {
+      "type": "li",
+      "text": "Language settings"
+    },
+    {
+      "type": "li",
+      "text": "Saved choices"
+    },
+    {
+      "type": "li",
+      "text": "Interface settings"
+    },
+    {
+      "type": "h2",
+      "text": "6. Marketing Cookies"
+    },
+    {
+      "type": "p",
+      "text": "Marketing cookies may be used to:"
+    },
+    {
+      "type": "li",
+      "text": "Measure advertising effectiveness"
+    },
+    {
+      "type": "li",
+      "text": "Improve campaigns"
+    },
+    {
+      "type": "li",
+      "text": "Deliver relevant advertisements"
+    },
+    {
+      "type": "li",
+      "text": "Track marketing performance"
+    },
+    {
+      "type": "p",
+      "text": "These cookies may be placed by Webhood Infotech or approved\n    third-party providers."
+    },
+    {
+      "type": "h2",
+      "text": "7. Third-Party Cookies"
+    },
+    {
+      "type": "p",
+      "text": "Third-party services integrated into our websites and digital\n    platforms may place cookies, including:"
+    },
+    {
+      "type": "li",
+      "text": "Google"
+    },
+    {
+      "type": "li",
+      "text": "Meta"
+    },
+    {
+      "type": "li",
+      "text": "LinkedIn"
+    },
+    {
+      "type": "li",
+      "text": "Microsoft"
+    },
+    {
+      "type": "li",
+      "text": "Analytics providers"
+    },
+    {
+      "type": "li",
+      "text": "Advertising networks"
+    },
+    {
+      "type": "p",
+      "text": "Third-party cookies are governed by the privacy and cookie policies\n      of their respective providers."
+    },
+    {
+      "type": "h2",
+      "text": "8. Managing Cookies"
+    },
+    {
+      "type": "p",
+      "text": "Users can manage cookies through their browser settings."
+    },
+    {
+      "type": "p",
+      "text": "Most browsers allow users to:"
+    },
+    {
+      "type": "li",
+      "text": "View cookies"
+    },
+    {
+      "type": "li",
+      "text": "Delete cookies"
+    },
+    {
+      "type": "li",
+      "text": "Block cookies"
+    },
+    {
+      "type": "li",
+      "text": "Restrict tracking"
+    },
+    {
+      "type": "p",
+      "text": "Disabling cookies may impact certain website features and functionality."
+    },
+    {
+      "type": "h2",
+      "text": "9. Cookie Retention"
+    },
+    {
+      "type": "p",
+      "text": "Cookie retention periods vary depending on:"
+    },
+    {
+      "type": "li",
+      "text": "Cookie type"
+    },
+    {
+      "type": "li",
+      "text": "Browser settings"
+    },
+    {
+      "type": "li",
+      "text": "Service provider policies"
+    },
+    {
+      "type": "p",
+      "text": "Some cookies may expire automatically while others remain stored\n    until manually deleted by the user."
+    },
+    {
+      "type": "h2",
+      "text": "10. Policy Updates"
+    },
+    {
+      "type": "p",
+      "text": "Webhood Infotech may update this Cookie Policy from time to time\n    to reflect changes in technology, legal requirements, or business\n    practices."
+    },
+    {
+      "type": "p",
+      "text": "Updated versions become effective upon publication on our website."
+    },
+    {
+      "type": "p",
+      "text": "Continued use of our services after updates constitutes acceptance\n    of the revised Policy."
+    },
+    {
+      "type": "h2",
+      "text": "11. Contact"
+    },
+    {
+      "type": "p",
+      "text": "By using Webhood services, users acknowledge and agree to comply\n    with this Acceptable Use Policy."
+    }
+  ],
+  "refund-and-cancellation": [
+    {
+      "type": "h1",
+      "text": "Refund & Cancellation Policy"
+    },
+    {
+      "type": "p",
+      "text": "Last Updated: June 15, 2026"
+    },
+    {
+      "type": "p",
+      "text": "This Refund & Cancellation Policy (\"Policy\") governs the terms and conditions for refunds,\n             cancellations, and service termination relating to products and services offered by Webhood Infotech.\n             All users, clients, subscribers, partners, and account holders must comply with this Policy."
+    },
+    {
+      "type": "h2",
+      "text": "1. Introduction"
+    },
+    {
+      "type": "p",
+      "text": "This Refund & Cancellation Policy (\"Policy\") governs refunds,\n    cancellations, payment reversals, disputes, and service termination\n    relating to products and services offered by Webhood Infotech\n    (\"Webhood\", \"Company\", \"we\", \"our\", or \"us\")."
+    },
+    {
+      "type": "p",
+      "text": "By purchasing any service, software, subscription, package, SaaS\n    product, automation solution, AI solution, website, application,\n    maintenance plan, or consulting service from Webhood Infotech,\n    you agree to this Policy."
+    },
+    {
+      "type": "h2",
+      "text": "2. General Principle"
+    },
+    {
+      "type": "p",
+      "text": "Webhood allocates resources, personnel, infrastructure, software\n    licenses, development time, and project capacity immediately upon\n    project acceptance."
+    },
+    {
+      "type": "p",
+      "text": "For this reason, refunds are limited and subject to the conditions\n    outlined in this Policy."
+    },
+    {
+      "type": "p",
+      "text": "All refund decisions shall be made solely by Webhood in accordance\n    with these Terms."
+    },
+    {
+      "type": "h2",
+      "text": "3. Project Cancellation Before Work Begins"
+    },
+    {
+      "type": "p",
+      "text": "A Client may request cancellation before work has commenced."
+    },
+    {
+      "type": "p",
+      "text": "For the purpose of this Policy, work shall be deemed to have\n    commenced when any of the following occurs:"
+    },
+    {
+      "type": "li",
+      "text": "Project onboarding begins"
+    },
+    {
+      "type": "li",
+      "text": "Requirements gathering begins"
+    },
+    {
+      "type": "li",
+      "text": "Discovery sessions begin"
+    },
+    {
+      "type": "li",
+      "text": "Design work begins"
+    },
+    {
+      "type": "li",
+      "text": "Development work begins"
+    },
+    {
+      "type": "li",
+      "text": "Project resources are allocated"
+    },
+    {
+      "type": "li",
+      "text": "Project planning activities commence"
+    },
+    {
+      "type": "p",
+      "text": "If cancellation is requested before work begins, Webhood may,\n    at its sole discretion, approve a partial or full refund after\n    deducting any administrative, transaction, consultation, or\n    onboarding costs incurred."
+    },
+    {
+      "type": "h2",
+      "text": "4. Project Cancellation After Work Begins"
+    },
+    {
+      "type": "p",
+      "text": "Once work has commenced:"
+    },
+    {
+      "type": "li",
+      "text": "Payments become non-refundable."
+    },
+    {
+      "type": "li",
+      "text": "Advance payments become non-refundable."
+    },
+    {
+      "type": "li",
+      "text": "Deposits become non-refundable."
+    },
+    {
+      "type": "li",
+      "text": "Resource allocation fees become non-refundable."
+    },
+    {
+      "type": "p",
+      "text": "This applies regardless of project completion status."
+    },
+    {
+      "type": "h2",
+      "text": "5. Design Approval Policy"
+    },
+    {
+      "type": "p",
+      "text": "Once a design, wireframe, UI concept, prototype, mockup, visual\n    layout, branding concept, or other design deliverable has been\n    reviewed and approved by the Client:"
+    },
+    {
+      "type": "li",
+      "text": "No refund shall be available."
+    },
+    {
+      "type": "li",
+      "text": "The project shall be considered accepted at the design stage."
+    },
+    {
+      "type": "li",
+      "text": "Subsequent cancellation shall not create any refund obligation."
+    },
+    {
+      "type": "p",
+      "text": "Client approval may be provided through:"
+    },
+    {
+      "type": "li",
+      "text": "Email"
+    },
+    {
+      "type": "li",
+      "text": "WhatsApp"
+    },
+    {
+      "type": "li",
+      "text": "Project management platforms"
+    },
+    {
+      "type": "li",
+      "text": "Written communication"
+    },
+    {
+      "type": "li",
+      "text": "Verbal confirmation followed by project continuation"
+    },
+    {
+      "type": "li",
+      "text": "Any other reasonably verifiable communication"
+    },
+    {
+      "type": "h2",
+      "text": "6. Milestone-Based Projects"
+    },
+    {
+      "type": "p",
+      "text": "Where projects are divided into milestones:"
+    },
+    {
+      "type": "li",
+      "text": "Completed milestones remain non-refundable."
+    },
+    {
+      "type": "li",
+      "text": "Approved milestones remain non-refundable."
+    },
+    {
+      "type": "li",
+      "text": "Delivered milestones remain non-refundable."
+    },
+    {
+      "type": "p",
+      "text": "Payments associated with completed work shall not be refunded."
+    },
+    {
+      "type": "h2",
+      "text": "7. Custom Development Services"
+    },
+    {
+      "type": "p",
+      "text": "Due to the customized nature of development services, the following\n    are strictly non-refundable:"
+    },
+    {
+      "type": "li",
+      "text": "Website development"
+    },
+    {
+      "type": "li",
+      "text": "Software development"
+    },
+    {
+      "type": "li",
+      "text": "Mobile application development"
+    },
+    {
+      "type": "li",
+      "text": "CRM development"
+    },
+    {
+      "type": "li",
+      "text": "ERP development"
+    },
+    {
+      "type": "li",
+      "text": "AI development"
+    },
+    {
+      "type": "li",
+      "text": "Automation systems"
+    },
+    {
+      "type": "li",
+      "text": "API integrations"
+    },
+    {
+      "type": "li",
+      "text": "Custom coding"
+    },
+    {
+      "type": "li",
+      "text": "Technical consulting"
+    },
+    {
+      "type": "li",
+      "text": "UI/UX design services"
+    },
+    {
+      "type": "p",
+      "text": "Once work begins, refunds shall not be available."
+    },
+    {
+      "type": "h2",
+      "text": "8. Packaged Solutions"
+    },
+    {
+      "type": "p",
+      "text": "Packaged solutions may include combinations of:"
+    },
+    {
+      "type": "li",
+      "text": "Website development"
+    },
+    {
+      "type": "li",
+      "text": "Marketing automation"
+    },
+    {
+      "type": "li",
+      "text": "CRM implementation"
+    },
+    {
+      "type": "li",
+      "text": "AI solutions"
+    },
+    {
+      "type": "li",
+      "text": "Consulting services"
+    },
+    {
+      "type": "li",
+      "text": "Maintenance services"
+    },
+    {
+      "type": "li",
+      "text": "Other bundled services"
+    },
+    {
+      "type": "p",
+      "text": "Unless otherwise agreed in writing:"
+    },
+    {
+      "type": "li",
+      "text": "Packaged solutions require advance payment."
+    },
+    {
+      "type": "li",
+      "text": "Payments for packaged solutions are non-refundable once implementation begins."
+    },
+    {
+      "type": "h2",
+      "text": "9. SaaS Products"
+    },
+    {
+      "type": "p",
+      "text": "Subscription-based services, SaaS platforms, AI tools, software\n    licenses, and digital products are generally non-refundable."
+    },
+    {
+      "type": "p",
+      "text": "This includes:"
+    },
+    {
+      "type": "li",
+      "text": "Monthly subscriptions"
+    },
+    {
+      "type": "li",
+      "text": "Annual subscriptions"
+    },
+    {
+      "type": "li",
+      "text": "Usage-based subscriptions"
+    },
+    {
+      "type": "li",
+      "text": "AI service subscriptions"
+    },
+    {
+      "type": "li",
+      "text": "Platform access fees"
+    },
+    {
+      "type": "h2",
+      "text": "10. Subscription Cancellation"
+    },
+    {
+      "type": "p",
+      "text": "Clients may cancel subscriptions at any time."
+    },
+    {
+      "type": "p",
+      "text": "Cancellation shall:"
+    },
+    {
+      "type": "li",
+      "text": "Prevent future billing cycles."
+    },
+    {
+      "type": "li",
+      "text": "Not create entitlement to a refund."
+    },
+    {
+      "type": "li",
+      "text": "Not reverse previous charges."
+    },
+    {
+      "type": "p",
+      "text": "Access shall remain active until the end of the current billing period\n    unless otherwise stated."
+    },
+    {
+      "type": "h2",
+      "text": "11. Domain Names"
+    },
+    {
+      "type": "p",
+      "text": "Domain registrations are non-refundable."
+    },
+    {
+      "type": "p",
+      "text": "This includes:"
+    },
+    {
+      "type": "li",
+      "text": "New registrations"
+    },
+    {
+      "type": "li",
+      "text": "Renewals"
+    },
+    {
+      "type": "li",
+      "text": "Transfers"
+    },
+    {
+      "type": "li",
+      "text": "Premium domains"
+    },
+    {
+      "type": "p",
+      "text": "Once a domain is purchased, no refund shall be provided."
+    },
+    {
+      "type": "h2",
+      "text": "12. Hosting Services"
+    },
+    {
+      "type": "p",
+      "text": "Hosting services are subject to provider policies."
+    },
+    {
+      "type": "p",
+      "text": "Where hosting fees have been paid to third-party providers:"
+    },
+    {
+      "type": "li",
+      "text": "Such fees may be non-refundable."
+    },
+    {
+      "type": "li",
+      "text": "Refund eligibility shall depend upon provider policies."
+    },
+    {
+      "type": "p",
+      "text": "Webhood shall not be responsible for refunds denied by hosting providers."
+    },
+    {
+      "type": "h2",
+      "text": "13. Third-Party Costs"
+    },
+    {
+      "type": "p",
+      "text": "Refunds shall not apply to expenses already incurred on behalf of\n    the Client, including:"
+    },
+    {
+      "type": "li",
+      "text": "Domain purchases"
+    },
+    {
+      "type": "li",
+      "text": "Hosting purchases"
+    },
+    {
+      "type": "li",
+      "text": "Software licenses"
+    },
+    {
+      "type": "li",
+      "text": "Premium plugins"
+    },
+    {
+      "type": "li",
+      "text": "API credits"
+    },
+    {
+      "type": "li",
+      "text": "Advertising spend"
+    },
+    {
+      "type": "li",
+      "text": "Third-party subscriptions"
+    },
+    {
+      "type": "li",
+      "text": "Payment gateway charges"
+    },
+    {
+      "type": "li",
+      "text": "Cloud infrastructure costs"
+    },
+    {
+      "type": "p",
+      "text": "Such expenses remain payable by the Client."
+    },
+    {
+      "type": "h2",
+      "text": "14. Change of Mind"
+    },
+    {
+      "type": "p",
+      "text": "Refund requests based on:"
+    },
+    {
+      "type": "li",
+      "text": "Change of business plans"
+    },
+    {
+      "type": "li",
+      "text": "Change of priorities"
+    },
+    {
+      "type": "li",
+      "text": "Internal management decisions"
+    },
+    {
+      "type": "li",
+      "text": "Budget constraints"
+    },
+    {
+      "type": "li",
+      "text": "Market conditions"
+    },
+    {
+      "type": "li",
+      "text": "Personal preferences"
+    },
+    {
+      "type": "p",
+      "text": "Shall not qualify for refunds once work has commenced."
+    },
+    {
+      "type": "h2",
+      "text": "15. Delayed Projects Caused by Client"
+    },
+    {
+      "type": "p",
+      "text": "Refunds shall not be available where delays arise from:"
+    },
+    {
+      "type": "li",
+      "text": "Missing content"
+    },
+    {
+      "type": "li",
+      "text": "Missing approvals"
+    },
+    {
+      "type": "li",
+      "text": "Missing credentials"
+    },
+    {
+      "type": "li",
+      "text": "Client-side decisions"
+    },
+    {
+      "type": "li",
+      "text": "Lack of communication"
+    },
+    {
+      "type": "li",
+      "text": "Internal client delays"
+    },
+    {
+      "type": "p",
+      "text": "Project timelines may be revised accordingly."
+    },
+    {
+      "type": "h2",
+      "text": "16. Project Abandonment"
+    },
+    {
+      "type": "p",
+      "text": "If a Client becomes unresponsive for sixty (60) consecutive days:"
+    },
+    {
+      "type": "li",
+      "text": "The project may be classified as abandoned."
+    },
+    {
+      "type": "li",
+      "text": "Webhood may terminate the engagement."
+    },
+    {
+      "type": "li",
+      "text": "Any payments made shall be forfeited."
+    },
+    {
+      "type": "li",
+      "text": "No refund shall be issued."
+    },
+    {
+      "type": "p",
+      "text": "Prior to abandonment, Webhood may issue reminders through available\n    communication channels."
+    },
+    {
+      "type": "h2",
+      "text": "17. Chargebacks and Payment Disputes"
+    },
+    {
+      "type": "p",
+      "text": "Clients agree to contact Webhood before initiating:"
+    },
+    {
+      "type": "li",
+      "text": "Chargebacks"
+    },
+    {
+      "type": "li",
+      "text": "Payment disputes"
+    },
+    {
+      "type": "li",
+      "text": "Bank reversals"
+    },
+    {
+      "type": "li",
+      "text": "Payment processor claims"
+    },
+    {
+      "type": "p",
+      "text": "Improper chargebacks may constitute breach of contract."
+    },
+    {
+      "type": "p",
+      "text": "Webhood reserves the right to provide documentation, communications,\n    project records, approvals, and evidence to financial institutions in\n    defense of disputed transactions."
+    },
+    {
+      "type": "h2",
+      "text": "18. Promotional Offers"
+    },
+    {
+      "type": "p",
+      "text": "Refund eligibility for discounted, promotional, special-offer, or\n    limited-time services may differ from standard services."
+    },
+    {
+      "type": "p",
+      "text": "Additional restrictions may apply."
+    },
+    {
+      "type": "h2",
+      "text": "19. Exceptional Refunds"
+    },
+    {
+      "type": "p",
+      "text": "In rare situations, Webhood may voluntarily approve a refund."
+    },
+    {
+      "type": "p",
+      "text": "Such approval:"
+    },
+    {
+      "type": "li",
+      "text": "Is entirely discretionary."
+    },
+    {
+      "type": "li",
+      "text": "Shall not establish precedent."
+    },
+    {
+      "type": "li",
+      "text": "Shall not create future obligations."
+    },
+    {
+      "type": "p",
+      "text": "Refund amounts may be reduced to account for:"
+    },
+    {
+      "type": "li",
+      "text": "Work completed"
+    },
+    {
+      "type": "li",
+      "text": "Resources allocated"
+    },
+    {
+      "type": "li",
+      "text": "Administrative expenses"
+    },
+    {
+      "type": "li",
+      "text": "Transaction costs"
+    },
+    {
+      "type": "li",
+      "text": "Third-party expenses"
+    },
+    {
+      "type": "h2",
+      "text": "20. Refund Processing"
+    },
+    {
+      "type": "p",
+      "text": "Where a refund is approved:"
+    },
+    {
+      "type": "li",
+      "text": "Processing may require 7–30 business days."
+    },
+    {
+      "type": "li",
+      "text": "Refunds shall be issued through the original payment method where possible."
+    },
+    {
+      "type": "li",
+      "text": "Banking delays may occur outside Webhood's control."
+    },
+    {
+      "type": "h2",
+      "text": "21. Limitation of Refund Liability"
+    },
+    {
+      "type": "p",
+      "text": "The maximum refund amount, if approved, shall never exceed the amount\n    actually paid by the Client for the specific service in question."
+    },
+    {
+      "type": "p",
+      "text": "No compensation shall be provided for:"
+    },
+    {
+      "type": "li",
+      "text": "Lost profits"
+    },
+    {
+      "type": "li",
+      "text": "Lost opportunities"
+    },
+    {
+      "type": "li",
+      "text": "Business interruptions"
+    },
+    {
+      "type": "li",
+      "text": "Indirect damages"
+    },
+    {
+      "type": "li",
+      "text": "Consequential damages"
+    },
+    {
+      "type": "h2",
+      "text": "22. International Clients"
+    },
+    {
+      "type": "p",
+      "text": "International payments may be subject to:"
+    },
+    {
+      "type": "li",
+      "text": "Currency conversion fees"
+    },
+    {
+      "type": "li",
+      "text": "Banking fees"
+    },
+    {
+      "type": "li",
+      "text": "Transfer fees"
+    },
+    {
+      "type": "li",
+      "text": "Payment processor fees"
+    },
+    {
+      "type": "p",
+      "text": "Such charges are generally non-refundable."
+    },
+    {
+      "type": "h2",
+      "text": "23. Governing Law"
+    },
+    {
+      "type": "p",
+      "text": "This Policy shall be governed by the laws of India."
+    },
+    {
+      "type": "p",
+      "text": "Any dispute relating to refunds, cancellations, or payment matters\n    shall fall under the exclusive jurisdiction of the courts of\n    Jamshedpur, Jharkhand, India."
+    },
+    {
+      "type": "h2",
+      "text": "24. Contact"
+    },
+    {
+      "type": "p",
+      "text": "By using Webhood services, users acknowledge and agree to comply\n    with this Acceptable Use Policy."
+    }
+  ],
+  "saas-subscription-terms": [
+    {
+      "type": "h1",
+      "text": "SAAS and Subscription Terms"
+    },
+    {
+      "type": "p",
+      "text": "Last Updated: June 15, 2026"
+    },
+    {
+      "type": "p",
+      "text": "These SaaS & Subscription Terms (\"SaaS Terms\") govern the access to\n        and use of software, applications, AI systems, automation tools,\n        subscription services, cloud platforms, APIs, digital products, and\n        Software-as-a-Service (SaaS) solutions provided by Webhood Infotech.\n        By creating an account, subscribing to a service, accessing a platform,\n        using an API, purchasing a subscription, or otherwise using any\n        Webhood SaaS product, you agree to these Terms."
+    },
+    {
+      "type": "h2",
+      "text": "1. Introduction"
+    },
+    {
+      "type": "p",
+      "text": "These SaaS & Subscription Terms (\"SaaS Terms\") govern the access to\n          and use of software, applications, AI systems, automation tools,\n          subscription services, cloud platforms, APIs, digital products,\n          and Software-as-a-Service (SaaS) solutions provided by Webhood\n          Infotech (\"Webhood\", \"Company\", \"we\", \"our\", or \"us\")."
+    },
+    {
+      "type": "p",
+      "text": "These SaaS Terms supplement the Terms & Conditions, Privacy Policy,\n          Refund Policy, SLA, and any applicable service agreement."
+    },
+    {
+      "type": "p",
+      "text": "By creating an account, subscribing to a service, accessing a\n          platform, using an API, purchasing a subscription, or otherwise\n          using any Webhood SaaS product, you agree to these Terms."
+    },
+    {
+      "type": "h2",
+      "text": "2. Scope"
+    },
+    {
+      "type": "p",
+      "text": "These Terms apply to:"
+    },
+    {
+      "type": "li",
+      "text": "SaaS platforms"
+    },
+    {
+      "type": "li",
+      "text": "AI Sales Assistants"
+    },
+    {
+      "type": "li",
+      "text": "AI Chatbots"
+    },
+    {
+      "type": "li",
+      "text": "CRM Systems"
+    },
+    {
+      "type": "li",
+      "text": "ERP Systems"
+    },
+    {
+      "type": "li",
+      "text": "Automation Platforms"
+    },
+    {
+      "type": "li",
+      "text": "Lead Management Systems"
+    },
+    {
+      "type": "li",
+      "text": "Marketing Platforms"
+    },
+    {
+      "type": "li",
+      "text": "Customer Engagement Platforms"
+    },
+    {
+      "type": "li",
+      "text": "APIs"
+    },
+    {
+      "type": "li",
+      "text": "Mobile Applications"
+    },
+    {
+      "type": "li",
+      "text": "Web Applications"
+    },
+    {
+      "type": "li",
+      "text": "Future subscription-based products developed by Webhood"
+    },
+    {
+      "type": "h2",
+      "text": "3. Account Registration"
+    },
+    {
+      "type": "p",
+      "text": "To access certain services, users may be required to:"
+    },
+    {
+      "type": "li",
+      "text": "Create an account"
+    },
+    {
+      "type": "li",
+      "text": "Provide accurate information"
+    },
+    {
+      "type": "li",
+      "text": "Maintain updated information"
+    },
+    {
+      "type": "li",
+      "text": "Verify contact details"
+    },
+    {
+      "type": "li",
+      "text": "Create login credentials"
+    },
+    {
+      "type": "p",
+      "text": "Users are responsible for maintaining the confidentiality of\n          their account credentials."
+    },
+    {
+      "type": "p",
+      "text": "Users remain responsible for all activities occurring under\n          their account."
+    },
+    {
+      "type": "h2",
+      "text": "4. Account Security"
+    },
+    {
+      "type": "p",
+      "text": "Users agree to:"
+    },
+    {
+      "type": "li",
+      "text": "Use strong passwords"
+    },
+    {
+      "type": "li",
+      "text": "Protect account credentials"
+    },
+    {
+      "type": "li",
+      "text": "Prevent unauthorized access"
+    },
+    {
+      "type": "li",
+      "text": "Notify Webhood immediately upon suspected compromise"
+    },
+    {
+      "type": "p",
+      "text": "Webhood shall not be liable for losses resulting from compromised\n          credentials caused by user negligence."
+    },
+    {
+      "type": "h2",
+      "text": "5. Subscription Plans"
+    },
+    {
+      "type": "p",
+      "text": "Webhood may offer:"
+    },
+    {
+      "type": "li",
+      "text": "Monthly subscriptions"
+    },
+    {
+      "type": "li",
+      "text": "Quarterly subscriptions"
+    },
+    {
+      "type": "li",
+      "text": "Annual subscriptions"
+    },
+    {
+      "type": "li",
+      "text": "Enterprise subscriptions"
+    },
+    {
+      "type": "li",
+      "text": "Usage-based subscriptions"
+    },
+    {
+      "type": "li",
+      "text": "Custom commercial plans"
+    },
+    {
+      "type": "p",
+      "text": "Plan details shall be defined on the applicable pricing page,\n          proposal, invoice, contract, or service agreement."
+    },
+    {
+      "type": "h2",
+      "text": "6. Free Trials"
+    },
+    {
+      "type": "p",
+      "text": "Webhood may provide:"
+    },
+    {
+      "type": "li",
+      "text": "Free trials"
+    },
+    {
+      "type": "li",
+      "text": "Demo accounts"
+    },
+    {
+      "type": "li",
+      "text": "Evaluation accounts"
+    },
+    {
+      "type": "li",
+      "text": "Limited-access plans"
+    },
+    {
+      "type": "p",
+      "text": "Webhood reserves the right to:"
+    },
+    {
+      "type": "li",
+      "text": "Restrict features"
+    },
+    {
+      "type": "li",
+      "text": "Limit usage"
+    },
+    {
+      "type": "li",
+      "text": "Terminate trials"
+    },
+    {
+      "type": "li",
+      "text": "Require payment after trial expiration"
+    },
+    {
+      "type": "p",
+      "text": "without liability."
+    },
+    {
+      "type": "h2",
+      "text": "7. Subscription Billing"
+    },
+    {
+      "type": "p",
+      "text": "By subscribing, users authorize Webhood and its payment providers\n          to charge applicable fees."
+    },
+    {
+      "type": "p",
+      "text": "Subscription fees may include:"
+    },
+    {
+      "type": "li",
+      "text": "Platform fees"
+    },
+    {
+      "type": "li",
+      "text": "License fees"
+    },
+    {
+      "type": "li",
+      "text": "AI usage fees"
+    },
+    {
+      "type": "li",
+      "text": "Storage fees"
+    },
+    {
+      "type": "li",
+      "text": "Add-on fees"
+    },
+    {
+      "type": "li",
+      "text": "Support fees"
+    },
+    {
+      "type": "li",
+      "text": "Integration fees"
+    },
+    {
+      "type": "p",
+      "text": "Users remain responsible for applicable taxes, duties, levies,\n          and government charges."
+    },
+    {
+      "type": "h2",
+      "text": "8. Subscription Renewals"
+    },
+    {
+      "type": "p",
+      "text": "Unless otherwise specified:"
+    },
+    {
+      "type": "p",
+      "text": "Subscriptions may automatically renew at the end of each\n          billing cycle."
+    },
+    {
+      "type": "p",
+      "text": "Users may cancel before the next renewal date to avoid future\n          charges."
+    },
+    {
+      "type": "p",
+      "text": "Failure to cancel before renewal may result in charges for\n          the next billing period."
+    },
+    {
+      "type": "h2",
+      "text": "9. Cancellation Policy"
+    },
+    {
+      "type": "p",
+      "text": "Users may cancel subscriptions at any time."
+    },
+    {
+      "type": "p",
+      "text": "Cancellation shall:"
+    },
+    {
+      "type": "li",
+      "text": "Stop future renewals"
+    },
+    {
+      "type": "li",
+      "text": "Prevent future subscription charges"
+    },
+    {
+      "type": "p",
+      "text": "Cancellation shall not:"
+    },
+    {
+      "type": "li",
+      "text": "Generate refunds"
+    },
+    {
+      "type": "li",
+      "text": "Reverse previous payments"
+    },
+    {
+      "type": "li",
+      "text": "Waive outstanding balances"
+    },
+    {
+      "type": "p",
+      "text": "Access may continue until the end of the active billing period."
+    },
+    {
+      "type": "h2",
+      "text": "10. Refund Policy"
+    },
+    {
+      "type": "p",
+      "text": "Subscription payments are generally non-refundable."
+    },
+    {
+      "type": "p",
+      "text": "This includes:"
+    },
+    {
+      "type": "li",
+      "text": "Monthly plans"
+    },
+    {
+      "type": "li",
+      "text": "Annual plans"
+    },
+    {
+      "type": "li",
+      "text": "AI subscriptions"
+    },
+    {
+      "type": "li",
+      "text": "Platform subscriptions"
+    },
+    {
+      "type": "li",
+      "text": "Add-on services"
+    },
+    {
+      "type": "p",
+      "text": "Refunds may only be granted where required by law or expressly approved by Webhood."
+    },
+    {
+      "type": "h2",
+      "text": "11. Acceptable Use"
+    },
+    {
+      "type": "p",
+      "text": "Users agree not to:"
+    },
+    {
+      "type": "li",
+      "text": "Violate laws"
+    },
+    {
+      "type": "li",
+      "text": "Engage in fraud"
+    },
+    {
+      "type": "li",
+      "text": "Distribute malware"
+    },
+    {
+      "type": "li",
+      "text": "Attempt unauthorized access"
+    },
+    {
+      "type": "li",
+      "text": "Interfere with platform operations"
+    },
+    {
+      "type": "li",
+      "text": "Reverse engineer software"
+    },
+    {
+      "type": "li",
+      "text": "Scrape data without authorization"
+    },
+    {
+      "type": "li",
+      "text": "Abuse APIs"
+    },
+    {
+      "type": "li",
+      "text": "Send spam"
+    },
+    {
+      "type": "li",
+      "text": "Conduct phishing activities"
+    },
+    {
+      "type": "li",
+      "text": "Use services for illegal purposes"
+    },
+    {
+      "type": "p",
+      "text": "Webhood reserves the right to suspend or terminate accounts involved in prohibited activities."
+    },
+    {
+      "type": "h2",
+      "text": "12. AI Services"
+    },
+    {
+      "type": "p",
+      "text": "Certain Webhood services may utilize artificial intelligence."
+    },
+    {
+      "type": "p",
+      "text": "Users acknowledge that:"
+    },
+    {
+      "type": "li",
+      "text": "AI outputs may contain inaccuracies."
+    },
+    {
+      "type": "li",
+      "text": "AI-generated responses require human review."
+    },
+    {
+      "type": "li",
+      "text": "AI systems may generate incomplete information."
+    },
+    {
+      "type": "li",
+      "text": "AI recommendations are not professional advice."
+    },
+    {
+      "type": "p",
+      "text": "Users remain solely responsible for decisions made using AI-generated outputs."
+    },
+    {
+      "type": "h2",
+      "text": "13. User Content"
+    },
+    {
+      "type": "p",
+      "text": "Users may upload:"
+    },
+    {
+      "type": "li",
+      "text": "Data"
+    },
+    {
+      "type": "li",
+      "text": "Files"
+    },
+    {
+      "type": "li",
+      "text": "Images"
+    },
+    {
+      "type": "li",
+      "text": "Documents"
+    },
+    {
+      "type": "li",
+      "text": "Customer records"
+    },
+    {
+      "type": "li",
+      "text": "Marketing materials"
+    },
+    {
+      "type": "li",
+      "text": "Business information"
+    },
+    {
+      "type": "p",
+      "text": "Users retain ownership of their content."
+    },
+    {
+      "type": "p",
+      "text": "However, users grant Webhood a limited license to process such content\n    for the purpose of operating and delivering services."
+    },
+    {
+      "type": "h2",
+      "text": "14. Data Responsibility"
+    },
+    {
+      "type": "p",
+      "text": "Users are responsible for:"
+    },
+    {
+      "type": "li",
+      "text": "Data accuracy"
+    },
+    {
+      "type": "li",
+      "text": "Data legality"
+    },
+    {
+      "type": "li",
+      "text": "Data permissions"
+    },
+    {
+      "type": "li",
+      "text": "Compliance with privacy laws"
+    },
+    {
+      "type": "p",
+      "text": "Users warrant that they possess all necessary rights to upload and\n    process submitted information."
+    },
+    {
+      "type": "h2",
+      "text": "15. Email and Messaging Compliance"
+    },
+    {
+      "type": "p",
+      "text": "Where SaaS products provide:"
+    },
+    {
+      "type": "li",
+      "text": "Email outreach"
+    },
+    {
+      "type": "li",
+      "text": "WhatsApp messaging"
+    },
+    {
+      "type": "li",
+      "text": "SMS communication"
+    },
+    {
+      "type": "li",
+      "text": "Marketing automation"
+    },
+    {
+      "type": "p",
+      "text": "Users remain solely responsible for compliance with:"
+    },
+    {
+      "type": "li",
+      "text": "Anti-spam laws"
+    },
+    {
+      "type": "li",
+      "text": "Marketing regulations"
+    },
+    {
+      "type": "li",
+      "text": "Data protection laws"
+    },
+    {
+      "type": "li",
+      "text": "Consent requirements"
+    },
+    {
+      "type": "p",
+      "text": "Webhood shall not be responsible for unlawful marketing activities\n    performed by users."
+    },
+    {
+      "type": "h2",
+      "text": "16. Usage Limits"
+    },
+    {
+      "type": "p",
+      "text": "Webhood may impose limits on:"
+    },
+    {
+      "type": "li",
+      "text": "Contacts"
+    },
+    {
+      "type": "li",
+      "text": "Leads"
+    },
+    {
+      "type": "li",
+      "text": "Users"
+    },
+    {
+      "type": "li",
+      "text": "Storage"
+    },
+    {
+      "type": "li",
+      "text": "API requests"
+    },
+    {
+      "type": "li",
+      "text": "Messages"
+    },
+    {
+      "type": "li",
+      "text": "AI requests"
+    },
+    {
+      "type": "li",
+      "text": "Email volume"
+    },
+    {
+      "type": "li",
+      "text": "Processing capacity"
+    },
+    {
+      "type": "p",
+      "text": "Usage limits may vary depending on subscription plans."
+    },
+    {
+      "type": "p",
+      "text": "Additional usage may require upgraded plans or additional charges."
+    },
+    {
+      "type": "h2",
+      "text": "17. Platform Availability"
+    },
+    {
+      "type": "p",
+      "text": "Webhood will use commercially reasonable efforts to maintain service\n    availability."
+    },
+    {
+      "type": "p",
+      "text": "However, Webhood does not guarantee:"
+    },
+    {
+      "type": "li",
+      "text": "Continuous uptime"
+    },
+    {
+      "type": "li",
+      "text": "Uninterrupted access"
+    },
+    {
+      "type": "li",
+      "text": "Error-free operation"
+    },
+    {
+      "type": "li",
+      "text": "Availability of specific features"
+    },
+    {
+      "type": "p",
+      "text": "Temporary interruptions may occur due to:"
+    },
+    {
+      "type": "li",
+      "text": "Maintenance"
+    },
+    {
+      "type": "li",
+      "text": "Security updates"
+    },
+    {
+      "type": "li",
+      "text": "Infrastructure failures"
+    },
+    {
+      "type": "li",
+      "text": "Third-party outages"
+    },
+    {
+      "type": "h2",
+      "text": "18. Third-Party Integrations"
+    },
+    {
+      "type": "p",
+      "text": "Services may integrate with:"
+    },
+    {
+      "type": "li",
+      "text": "Google"
+    },
+    {
+      "type": "li",
+      "text": "Microsoft"
+    },
+    {
+      "type": "li",
+      "text": "Meta"
+    },
+    {
+      "type": "li",
+      "text": "WhatsApp"
+    },
+    {
+      "type": "li",
+      "text": "OpenAI"
+    },
+    {
+      "type": "li",
+      "text": "Razorpay"
+    },
+    {
+      "type": "li",
+      "text": "Stripe"
+    },
+    {
+      "type": "li",
+      "text": "SMTP providers"
+    },
+    {
+      "type": "li",
+      "text": "Cloud providers"
+    },
+    {
+      "type": "p",
+      "text": "Webhood shall not be liable for:"
+    },
+    {
+      "type": "li",
+      "text": "Provider outages"
+    },
+    {
+      "type": "li",
+      "text": "API changes"
+    },
+    {
+      "type": "li",
+      "text": "Account suspensions"
+    },
+    {
+      "type": "li",
+      "text": "Pricing changes"
+    },
+    {
+      "type": "li",
+      "text": "Policy changes"
+    },
+    {
+      "type": "li",
+      "text": "Third-party failures"
+    },
+    {
+      "type": "h2",
+      "text": "19. Intellectual Property"
+    },
+    {
+      "type": "p",
+      "text": "All rights, title, and interest in Webhood products remain the\n    exclusive property of Webhood."
+    },
+    {
+      "type": "p",
+      "text": "This includes:"
+    },
+    {
+      "type": "li",
+      "text": "Source code"
+    },
+    {
+      "type": "li",
+      "text": "SaaS platforms"
+    },
+    {
+      "type": "li",
+      "text": "Software architecture"
+    },
+    {
+      "type": "li",
+      "text": "APIs"
+    },
+    {
+      "type": "li",
+      "text": "Databases"
+    },
+    {
+      "type": "li",
+      "text": "Automation systems"
+    },
+    {
+      "type": "li",
+      "text": "AI systems"
+    },
+    {
+      "type": "li",
+      "text": "Templates"
+    },
+    {
+      "type": "li",
+      "text": "Methodologies"
+    },
+    {
+      "type": "li",
+      "text": "Frameworks"
+    },
+    {
+      "type": "li",
+      "text": "Documentation"
+    },
+    {
+      "type": "li",
+      "text": "Trademarks"
+    },
+    {
+      "type": "p",
+      "text": "No ownership rights are transferred through subscription or platform access."
+    },
+    {
+      "type": "h2",
+      "text": "20. License Grant"
+    },
+    {
+      "type": "p",
+      "text": "Subject to compliance with these Terms, Webhood grants users a\n    limited, non-exclusive, non-transferable, revocable license to\n    access and use subscribed services."
+    },
+    {
+      "type": "p",
+      "text": "No rights are granted beyond those expressly stated."
+    },
+    {
+      "type": "h2",
+      "text": "21. Restrictions"
+    },
+    {
+      "type": "p",
+      "text": "Users shall not:"
+    },
+    {
+      "type": "li",
+      "text": "Copy software"
+    },
+    {
+      "type": "li",
+      "text": "Resell services without authorization"
+    },
+    {
+      "type": "li",
+      "text": "Modify proprietary systems"
+    },
+    {
+      "type": "li",
+      "text": "Create derivative works"
+    },
+    {
+      "type": "li",
+      "text": "Reverse engineer software"
+    },
+    {
+      "type": "li",
+      "text": "Circumvent security mechanisms"
+    },
+    {
+      "type": "p",
+      "text": "Except where prohibited by applicable law."
+    },
+    {
+      "type": "h2",
+      "text": "22. Account Suspension"
+    },
+    {
+      "type": "p",
+      "text": "Webhood may suspend accounts immediately where:"
+    },
+    {
+      "type": "li",
+      "text": "Payments remain unpaid"
+    },
+    {
+      "type": "li",
+      "text": "Fraud is suspected"
+    },
+    {
+      "type": "li",
+      "text": "Security risks exist"
+    },
+    {
+      "type": "li",
+      "text": "Abuse occurs"
+    },
+    {
+      "type": "li",
+      "text": "Terms are violated"
+    },
+    {
+      "type": "li",
+      "text": "Legal concerns arise"
+    },
+    {
+      "type": "p",
+      "text": "Suspension shall not create refund obligations."
+    },
+    {
+      "type": "h2",
+      "text": "23. Account Termination"
+    },
+    {
+      "type": "p",
+      "text": "Webhood may terminate accounts where:"
+    },
+    {
+      "type": "li",
+      "text": "Serious violations occur"
+    },
+    {
+      "type": "li",
+      "text": "Repeated violations occur"
+    },
+    {
+      "type": "li",
+      "text": "Fraudulent conduct is detected"
+    },
+    {
+      "type": "li",
+      "text": "Legal requirements necessitate termination"
+    },
+    {
+      "type": "p",
+      "text": "Upon termination:"
+    },
+    {
+      "type": "li",
+      "text": "Access may be revoked"
+    },
+    {
+      "type": "li",
+      "text": "Data may be removed"
+    },
+    {
+      "type": "li",
+      "text": "Services may cease"
+    },
+    {
+      "type": "p",
+      "text": "Subject to applicable legal obligations."
+    },
+    {
+      "type": "h2",
+      "text": "24. Data Retention After Termination"
+    },
+    {
+      "type": "p",
+      "text": "Following account termination, Webhood may:"
+    },
+    {
+      "type": "li",
+      "text": "Retain data for compliance purposes"
+    },
+    {
+      "type": "li",
+      "text": "Retain backup copies"
+    },
+    {
+      "type": "li",
+      "text": "Remove data after reasonable periods"
+    },
+    {
+      "type": "p",
+      "text": "Users are encouraged to export important data before cancellation."
+    },
+    {
+      "type": "h2",
+      "text": "25. Limitation of Liability"
+    },
+    {
+      "type": "p",
+      "text": "To the maximum extent permitted by law:"
+    },
+    {
+      "type": "p",
+      "text": "Webhood's total liability shall never exceed the amount paid by the\n    user during the twelve (12) months preceding the event giving rise\n    to the claim."
+    },
+    {
+      "type": "p",
+      "text": "Webhood shall not be liable for:"
+    },
+    {
+      "type": "li",
+      "text": "Lost revenue"
+    },
+    {
+      "type": "li",
+      "text": "Lost profits"
+    },
+    {
+      "type": "li",
+      "text": "Lost opportunities"
+    },
+    {
+      "type": "li",
+      "text": "Business interruption"
+    },
+    {
+      "type": "li",
+      "text": "Data loss"
+    },
+    {
+      "type": "li",
+      "text": "Indirect damages"
+    },
+    {
+      "type": "li",
+      "text": "Consequential damages"
+    },
+    {
+      "type": "li",
+      "text": "Special damages"
+    },
+    {
+      "type": "h2",
+      "text": "26. Indemnification"
+    },
+    {
+      "type": "p",
+      "text": "Users agree to indemnify and hold harmless Webhood from claims,\n    damages, liabilities, costs, expenses, and legal fees arising from:"
+    },
+    {
+      "type": "li",
+      "text": "User conduct"
+    },
+    {
+      "type": "li",
+      "text": "User content"
+    },
+    {
+      "type": "li",
+      "text": "Violation of laws"
+    },
+    {
+      "type": "li",
+      "text": "Violation of these Terms"
+    },
+    {
+      "type": "li",
+      "text": "Unauthorized activities"
+    },
+    {
+      "type": "h2",
+      "text": "27. Force Majeure"
+    },
+    {
+      "type": "p",
+      "text": "Webhood shall not be liable for delays, interruptions, or failures\n    caused by:"
+    },
+    {
+      "type": "li",
+      "text": "Natural disasters"
+    },
+    {
+      "type": "li",
+      "text": "Internet outages"
+    },
+    {
+      "type": "li",
+      "text": "Power failures"
+    },
+    {
+      "type": "li",
+      "text": "Cyberattacks"
+    },
+    {
+      "type": "li",
+      "text": "Government actions"
+    },
+    {
+      "type": "li",
+      "text": "Labor disputes"
+    },
+    {
+      "type": "li",
+      "text": "Pandemics"
+    },
+    {
+      "type": "li",
+      "text": "Events beyond reasonable control"
+    },
+    {
+      "type": "h2",
+      "text": "28. Modifications"
+    },
+    {
+      "type": "p",
+      "text": "Webhood may modify these SaaS Terms at any time."
+    },
+    {
+      "type": "p",
+      "text": "Updated versions become effective upon publication."
+    },
+    {
+      "type": "p",
+      "text": "Continued use of services constitutes acceptance of revised Terms."
+    },
+    {
+      "type": "h2",
+      "text": "29. Governing Law"
+    },
+    {
+      "type": "p",
+      "text": "These SaaS Terms shall be governed by the laws of India."
+    },
+    {
+      "type": "p",
+      "text": "Any dispute shall fall under the exclusive jurisdiction of the courts\n    located in Jamshedpur, Jharkhand, India."
+    },
+    {
+      "type": "h2",
+      "text": "30. Contact"
+    },
+    {
+      "type": "p",
+      "text": "By using Webhood services, users acknowledge and agree to comply\n    with this Acceptable Use Policy."
+    }
+  ]
+}

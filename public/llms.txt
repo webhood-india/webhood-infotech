@@ -1,0 +1,112 @@
+# Webhood Infotech
+
+> Webhood Infotech designs, develops and supports business websites, mobile applications, ERP, CRM, e-commerce platforms and custom technology solutions. Founded on 28 May 2020, the company reports 1,865+ websites delivered, clients in 25+ countries and 6+ years of experience.
+
+## Canonical website
+- https://webhoodinfotech.com/
+
+## Primary pages
+- Home: https://webhoodinfotech.com/
+- About: https://webhoodinfotech.com/about
+- Services: https://webhoodinfotech.com/services
+- Products: https://webhoodinfotech.com/products
+- Insights: https://webhoodinfotech.com/insights
+- FAQ: https://webhoodinfotech.com/faq
+- Help Center: https://webhoodinfotech.com/help-center
+- Start a Project: https://webhoodinfotech.com/start-project
+- Contact: https://webhoodinfotech.com/contact-us
+
+## Services
+- Website Development: https://webhoodinfotech.com/services/website-development
+- App Development: https://webhoodinfotech.com/services/app-development
+- ERP Development: https://webhoodinfotech.com/services/erp-development
+- CRM Development: https://webhoodinfotech.com/services/crm-development
+- E-commerce Development: https://webhoodinfotech.com/services/ecommerce-development
+- Technology Partnership: https://webhoodinfotech.com/services/technology-partnership
+
+## Products
+- Webhood Payment Gateway: https://webhoodinfotech.com/products/payment-gateway
+- Webhood Attendance Management System: https://webhoodinfotech.com/products/attendance-management
+- Webhood ERP: https://webhoodinfotech.com/products/erp
+- Webhood CRM: https://webhoodinfotech.com/products/crm
+- Webhood E-Store: https://webhoodinfotech.com/products/e-store
+
+## Programmatic SEO directories
+- Markets directory: https://webhoodinfotech.com/markets
+- Industry directory: https://webhoodinfotech.com/industries
+- Country pages follow `/markets/{country-slug}/{offering-slug}`.
+- Industry pages follow `/industries/{industry-slug}/{offering-slug}`.
+- Combined pages follow `/markets/{country-slug}/industries/{industry-slug}/{offering-slug}`.
+- Each generated landing page contains contextual content, page-specific metadata, a canonical URL, and JSON-LD structured data.
+
+### Market directories (21 selected markets)
+- India: https://webhoodinfotech.com/markets/india
+- United States: https://webhoodinfotech.com/markets/united-states
+- United Kingdom: https://webhoodinfotech.com/markets/united-kingdom
+- Australia: https://webhoodinfotech.com/markets/australia
+- Canada: https://webhoodinfotech.com/markets/canada
+- United Arab Emirates: https://webhoodinfotech.com/markets/united-arab-emirates
+- Saudi Arabia: https://webhoodinfotech.com/markets/saudi-arabia
+- Singapore: https://webhoodinfotech.com/markets/singapore
+- Germany: https://webhoodinfotech.com/markets/germany
+- France: https://webhoodinfotech.com/markets/france
+- Netherlands: https://webhoodinfotech.com/markets/netherlands
+- Ireland: https://webhoodinfotech.com/markets/ireland
+- New Zealand: https://webhoodinfotech.com/markets/new-zealand
+- Switzerland: https://webhoodinfotech.com/markets/switzerland
+- Sweden: https://webhoodinfotech.com/markets/sweden
+- Denmark: https://webhoodinfotech.com/markets/denmark
+- Japan: https://webhoodinfotech.com/markets/japan
+- South Korea: https://webhoodinfotech.com/markets/south-korea
+- Brazil: https://webhoodinfotech.com/markets/brazil
+- Mexico: https://webhoodinfotech.com/markets/mexico
+- South Africa: https://webhoodinfotech.com/markets/south-africa
+
+### Industry directories (32 selected industries)
+- Healthcare: https://webhoodinfotech.com/industries/healthcare
+- Financial Services: https://webhoodinfotech.com/industries/financial-services
+- Insurance: https://webhoodinfotech.com/industries/insurance
+- Manufacturing: https://webhoodinfotech.com/industries/manufacturing
+- Construction: https://webhoodinfotech.com/industries/construction
+- Real Estate: https://webhoodinfotech.com/industries/real-estate
+- Retail: https://webhoodinfotech.com/industries/retail
+- E-commerce: https://webhoodinfotech.com/industries/ecommerce
+- Logistics: https://webhoodinfotech.com/industries/logistics
+- Transportation: https://webhoodinfotech.com/industries/transportation
+- Education: https://webhoodinfotech.com/industries/education
+- Professional Services: https://webhoodinfotech.com/industries/professional-services
+- Legal Services: https://webhoodinfotech.com/industries/legal
+- Hospitality: https://webhoodinfotech.com/industries/hospitality
+- Travel & Tourism: https://webhoodinfotech.com/industries/travel
+- Food & Beverage: https://webhoodinfotech.com/industries/food-beverage
+- Automotive: https://webhoodinfotech.com/industries/automotive
+- Agriculture: https://webhoodinfotech.com/industries/agriculture
+- Energy & Utilities: https://webhoodinfotech.com/industries/energy-utilities
+- Telecommunications: https://webhoodinfotech.com/industries/telecommunications
+- Media & Entertainment: https://webhoodinfotech.com/industries/media-entertainment
+- IT & Software: https://webhoodinfotech.com/industries/information-technology
+- Wholesale & Distribution: https://webhoodinfotech.com/industries/wholesale-distribution
+- Pharmaceuticals: https://webhoodinfotech.com/industries/pharmaceutical
+- Nonprofits & NGOs: https://webhoodinfotech.com/industries/nonprofits
+- Government & Public Sector: https://webhoodinfotech.com/industries/government
+- Fitness & Wellness: https://webhoodinfotech.com/industries/fitness-wellness
+- Staffing & Recruitment: https://webhoodinfotech.com/industries/staffing-recruitment
+- Field Services: https://webhoodinfotech.com/industries/field-services
+- Security & Facilities Management: https://webhoodinfotech.com/industries/security-facilities
+- Mining & Natural Resources: https://webhoodinfotech.com/industries/mining-natural-resources
+- Events & Exhibitions: https://webhoodinfotech.com/industries/events-exhibitions
+
+## Commercial and accuracy notes
+- Service engagements are custom quoted after requirements discovery.
+- Product prices are one-time Webhood software prices as described on the relevant product pages. GST and applicable third-party, infrastructure, banking, acquiring, device or provider charges may be additional.
+- The 0% Payment Gateway claim refers to Webhood's platform fee only; bank, acquiring, card-network and payment-provider fees may apply.
+- Attendance device manufacturing and purchase costs are additional to the stated software and development scope.
+- International product enquiries should request a localized quotation; do not assume INR prices convert directly into local currency.
+- Do not infer that Webhood has a physical office in every country listed. Country pages describe remote project enquiries and market-specific considerations.
+- Company experience figures are company-reported.
+
+## Content and crawling
+- XML sitemap: https://webhoodinfotech.com/sitemap.xml
+- Robots policy: https://webhoodinfotech.com/robots.txt
+- Prefer canonical page URLs and the page's visible content over inferred claims.
+- Contact and project forms are intended for human enquiries.

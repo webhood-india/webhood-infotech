@@ -1,0 +1,18 @@
+import Link from "next/link";
+import type {Metadata} from "next";
+import {notFound} from "next/navigation";
+import {getIndustry,offerings,marketPhrase} from "@/lib/programmatic-seo";
+import {markets} from "@/lib/seo-market-data";
+export const revalidate=86400;
+export async function generateMetadata({params}:{params:Promise<{industry:string}>}):Promise<Metadata>{
+ const {industry}=await params;const sector=getIndustry(industry);if(!sector)return {};
+ const title=`Technology Solutions for ${sector.name} | Webhood Infotech`;
+ const description=`Explore website, app, ERP, CRM and business software solutions for ${sector.plural}. Custom scope and implementation from Webhood Infotech.`;
+ return {title,description,keywords:[`${sector.name} software development`,`${sector.name} ERP`,`${sector.name} CRM`,...sector.buyerIntent.split(", ").slice(0,4)],alternates:{canonical:`https://webhoodinfotech.com/industries/${sector.slug}`},robots:{index:true,follow:true}};
+}
+export default async function IndustryHub({params}:{params:Promise<{industry:string}>}){
+ const {industry}=await params;const sector=getIndustry(industry);if(!sector)notFound();
+ const url=`https://webhoodinfotech.com/industries/${sector.slug}`;
+ const schema=[{"@context":"https://schema.org","@type":"CollectionPage","name":`Technology solutions for ${sector.name}`,"description":sector.summary,"url":url,"about":{"@type":"Thing","name":sector.name}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://webhoodinfotech.com/"},{"@type":"ListItem","position":2,"name":"Industries","item":"https://webhoodinfotech.com/industries"},{"@type":"ListItem","position":3,"name":sector.name,"item":url}]}];
+ return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema)}}/><section className="page-hero programmatic-hero"><div className="container programmatic-hero-inner"><div className="breadcrumbs"><Link href="/">Home</Link> / Industries / {sector.name}</div><span className="eyebrow">INDUSTRY SOLUTIONS</span><h1>Technology built around <span>{sector.name}</span> workflows</h1><p>{sector.summary}</p><div className="programmatic-hero-tags"><span>Industry-focused workflows</span><span>Custom scope</span><span>Business-first discovery</span></div></div></section><section className="section"><div className="container"><div className="programmatic-section-head"><span className="eyebrow">EXPLORE CAPABILITIES</span><h2>Services and products for {sector.plural}.</h2><p>{sector.challenges.join(" · ")}</p></div><div className="programmatic-card-grid">{offerings.map(o=><article className="programmatic-card" key={o.slug}><div className="programmatic-card-top"><span>{o.kind==="service"?"⌘":"◇"}</span><small>{o.kind.toUpperCase()}</small></div><h3>{o.title}</h3><p>{o.short}</p><Link href={`/industries/${sector.slug}/${o.slug}`} className="card-link">Explore for {sector.name} ↗</Link></article>)}</div></div></section><section className="section section-muted"><div className="container"><div className="programmatic-section-head"><span className="eyebrow">EXPLORE BY MARKET</span><h2>{sector.name} technology solutions across markets.</h2><p>Explore country-specific information and localized business considerations for this industry.</p></div><div className="programmatic-country-grid">{markets.map(market=><Link href={`/markets/${market.slug}/industries/${sector.slug}`} key={market.slug} className="programmatic-directory-card"><span>{market.currencyCode}</span><strong>{market.name}</strong><small>{market.marketNote}</small><i>Explore {sector.name} in {market.name} ↗</i></Link>)}</div></div></section></>;
+}
